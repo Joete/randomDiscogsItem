@@ -1,24 +1,22 @@
 {
-  "generated_at": "2026-11-28T17:52:49.914048+00:00",
+  "generated_at": "2026-11-28T22:19:34.387423+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3948617,
-    "discogs_id": 3948617,
-    "title": "Mumps, Etc.",
-    "artist": "Why?",
-    "year": 2012,
-    "cover_image": "https://i.discogs.com/bzWzzl19g-jLUY0UTqcG9m9FU-f-5-utnvQ0bQmIkf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDg2/MTctMTQ1MDQwMjEz/OC00MjcyLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/Jyp8wPd6i7NueM66RCrFNfc1YcS_58hiiwP74Z8Nybg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDg2/MTctMTQ1MDQwMjEz/OC00MjcyLmpwZWc.jpeg",
+    "id": 1697761,
+    "discogs_id": 1697761,
+    "title": "20 Super Hits",
+    "artist": "Neil Diamond",
+    "year": 1975,
+    "cover_image": "https://i.discogs.com/vorkCfLmB2iuR2PZaOBaxH5AWP9MT_ygXpN5qlQwAPA/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc3/NjEtMTU0NDk3MDYw/MS0yNjEwLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Hs2GfcPiPtxtz2RhdbjJXTk3MHSFlIYvSyhOsqC5eqo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc3/NjEtMTU0NDk3MDYw/MS0yNjEwLmpwZWc.jpeg",
     "genres": [
-      "Hip Hop",
-      "Rock"
+      "Rock",
+      "Pop"
     ],
     "styles": [
-      "Leftfield",
-      "Experimental",
-      "Indie Rock"
+      "Soft Rock"
     ],
-    "label": "City Slang",
-    "discogs_url": "https://www.discogs.com/release/3948617"
+    "label": "MCA Records",
+    "discogs_url": "https://www.discogs.com/release/1697761"
   }
 }
