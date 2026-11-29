@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-11-28T22:19:34.387423+00:00",
+  "generated_at": "2026-11-29T13:05:08.611992+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1697761,
-    "discogs_id": 1697761,
-    "title": "20 Super Hits",
-    "artist": "Neil Diamond",
-    "year": 1975,
-    "cover_image": "https://i.discogs.com/vorkCfLmB2iuR2PZaOBaxH5AWP9MT_ygXpN5qlQwAPA/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc3/NjEtMTU0NDk3MDYw/MS0yNjEwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/Hs2GfcPiPtxtz2RhdbjJXTk3MHSFlIYvSyhOsqC5eqo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc3/NjEtMTU0NDk3MDYw/MS0yNjEwLmpwZWc.jpeg",
+    "id": 1310310,
+    "discogs_id": 1310310,
+    "title": "More Adventurous",
+    "artist": "Rilo Kiley",
+    "year": 2004,
+    "cover_image": "https://i.discogs.com/RA1JrlHTIbM5YmN3xlItZ_R7IRijEz-vUi4yltJ8sns/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTAz/MTAtMTU1MTMyMDI4/NC0zOTc5LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/epHROSn30bhdQG4vnjxknWv9zhwTVYGOk_Fd1p92Nko/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTAz/MTAtMTU1MTMyMDI4/NC0zOTc5LmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Soft Rock"
+      "Indie Rock"
     ],
-    "label": "MCA Records",
-    "discogs_url": "https://www.discogs.com/release/1697761"
+    "label": "Barsuk Records",
+    "discogs_url": "https://www.discogs.com/release/1310310"
   }
 }
