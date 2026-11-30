@@ -1,26 +1,24 @@
 {
-  "generated_at": "2026-11-29T22:24:52.591311+00:00",
+  "generated_at": "2026-11-30T15:03:11.592868+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 30045469,
-    "discogs_id": 30045469,
-    "title": "The Rabbit That Hunts Tigers",
-    "artist": "YĪN YĪN",
-    "year": 2023,
-    "cover_image": "https://i.discogs.com/NsJfNwXJCLSaBSQBJtoQGGPIKRYH2YS-u9SyNem1RVA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ1/NDY5LTE3MDk5ODM1/NzktOTc0My5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/XlV0WFFD0nB2rf4Xvc6aeOlE9gMBAXqCqWhUs0u8OMY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ1/NDY5LTE3MDk5ODM1/NzktOTc0My5qcGVn.jpeg",
+    "id": 2138123,
+    "discogs_id": 2138123,
+    "title": "The Best Of Cat Stevens",
+    "artist": "Cat Stevens",
+    "year": 1973,
+    "cover_image": "https://i.discogs.com/hNYS39_dw8PNgWxGfxjCn4kZuE9QdC1XMjQi91KaaIs/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzgx/MjMtMTM1NjU5MjI0/MC0zMzczLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/y49U0imhs7GdkRAIki0zfVV2OR1htFILZ__7AD11e6A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzgx/MjMtMTM1NjU5MjI0/MC0zMzczLmpwZWc.jpeg",
     "genres": [
       "Rock",
-      "Funk / Soul",
-      "Folk, World, & Country"
+      "Pop"
     ],
     "styles": [
-      "Psychedelic Rock",
-      "Instrumental",
-      "Disco",
-      "Funk"
+      "Folk Rock",
+      "Soft Rock",
+      "Pop Rock"
     ],
-    "label": "Les Disques Bongo Joe",
-    "discogs_url": "https://www.discogs.com/release/30045469"
+    "label": "Decca",
+    "discogs_url": "https://www.discogs.com/release/2138123"
   }
 }
