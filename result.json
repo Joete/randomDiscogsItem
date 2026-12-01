@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-01T06:21:20.476671+00:00",
+  "generated_at": "2026-12-01T22:22:56.830250+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 331235,
-    "discogs_id": 331235,
-    "title": "A Wie ABBA (Die Grössten Erfolge Von »Waterloo« Bis »Super Trouper«)",
-    "artist": "ABBA",
-    "year": 1981,
-    "cover_image": "https://i.discogs.com/F7VI4l2o6KWXcLI1S8thWMC-hYwllj2b9MjtSubbzAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTIz/NS0xMTM2NjczMTQz/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/WFgLcbfw9k1n9_DaXDTvk6jTdJ9Zs0QDOSkbOVcPUe0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTIz/NS0xMTM2NjczMTQz/LmpwZWc.jpeg",
+    "id": 1681045,
+    "discogs_id": 1681045,
+    "title": "Einsamkeit",
+    "artist": "Geier Sturzflug",
+    "year": 1984,
+    "cover_image": "https://i.discogs.com/tiv_OxeF3iFcROeov_8DV6-KEAhep5IwUic8PfoEJsA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEw/NDUtMTU0ODUxODkw/Ny03NzU0LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/4XcNcsMEWWtWjGDlJj_bkFKYQqjkcXJiOZncxyKa3i8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEw/NDUtMTU0ODUxODkw/Ny03NzU0LmpwZWc.jpeg",
     "genres": [
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Europop",
-      "Disco"
+      "Pop Rock"
     ],
-    "label": "Polydor",
-    "discogs_url": "https://www.discogs.com/release/331235"
+    "label": "Ariola",
+    "discogs_url": "https://www.discogs.com/release/1681045"
   }
 }
