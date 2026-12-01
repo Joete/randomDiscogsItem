@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-30T23:01:02.178183+00:00",
+  "generated_at": "2026-12-01T06:21:20.476671+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 4277770,
-    "discogs_id": 4277770,
-    "title": "Temple Of The Dog",
-    "artist": "Temple Of The Dog",
-    "year": 2010,
-    "cover_image": "https://i.discogs.com/PcxvMxcDte0_H1jyq_m_mh-GMgr9d2SGbfzecQ-R0xk/rs:fit/g:sm/q:90/h:148/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNzc3/NzAtMTQ0NDI3MDM5/NC01NDczLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/CqZ8Aeh1hB5q3bZjDHoJRWQGyyPWeWBIt7gIs6R6Hww/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNzc3/NzAtMTQ0NDI3MDM5/NC01NDczLmpwZWc.jpeg",
+    "id": 331235,
+    "discogs_id": 331235,
+    "title": "A Wie ABBA (Die Grössten Erfolge Von »Waterloo« Bis »Super Trouper«)",
+    "artist": "ABBA",
+    "year": 1981,
+    "cover_image": "https://i.discogs.com/F7VI4l2o6KWXcLI1S8thWMC-hYwllj2b9MjtSubbzAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTIz/NS0xMTM2NjczMTQz/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/WFgLcbfw9k1n9_DaXDTvk6jTdJ9Zs0QDOSkbOVcPUe0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTIz/NS0xMTM2NjczMTQz/LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Pop"
     ],
     "styles": [
-      "Alternative Rock",
-      "Grunge"
+      "Europop",
+      "Disco"
     ],
-    "label": "A&M Records (2)",
-    "discogs_url": "https://www.discogs.com/release/4277770"
+    "label": "Polydor",
+    "discogs_url": "https://www.discogs.com/release/331235"
   }
 }
