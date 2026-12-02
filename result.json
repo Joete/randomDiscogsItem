@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02T07:25:57.645458+00:00",
+  "generated_at": "2026-12-02T13:26:45.646239+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 820172,
-    "discogs_id": 820172,
-    "title": "Shove It",
-    "artist": "The Cross (3)",
-    "year": 1988,
-    "cover_image": "https://i.discogs.com/k5oOK6DvIphDhYQfoy1jDGT7VIPEpQTJvsaHC-AKjA8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDE3/Mi0xNzUxNzk3OTY2/LTE0ODYuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/wY11GwuAmOcdIdZhtbwA7AL4j8Ev6aiBeOhz7DHckyU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDE3/Mi0xNzUxNzk3OTY2/LTE0ODYuanBlZw.jpeg",
+    "id": 15122716,
+    "discogs_id": 15122716,
+    "title": "Live At The Ritz - An Acoustic Performance",
+    "artist": "Elbow",
+    "year": 2020,
+    "cover_image": "https://i.discogs.com/rdv9pZBx1MqUixj_XIRd3EBxpgOFUhagDz2lkWhjOLw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTIy/NzE2LTE1ODY5Njkw/OTktODUxOC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/P0oxHmY5z9TZd1YjEtMfCFOaWsQpj8l3bgREuP45zEw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTIy/NzE2LTE1ODY5Njkw/OTktODUxOC5qcGVn.jpeg",
     "genres": [
-      "Rock",
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Pop Rock"
+      "Acoustic",
+      "Indie Rock"
     ],
-    "label": "Virgin",
-    "discogs_url": "https://www.discogs.com/release/820172"
+    "label": "Polydor",
+    "discogs_url": "https://www.discogs.com/release/15122716"
   }
 }
