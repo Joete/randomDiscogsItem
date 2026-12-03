@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-03T12:10:37.061736+00:00",
+  "generated_at": "2026-12-03T17:43:11.747335+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1405842,
-    "discogs_id": 1405842,
-    "title": "Don't Believe The Truth",
-    "artist": "Oasis (2)",
-    "year": 2005,
-    "cover_image": "https://i.discogs.com/IJX9XtuzutE7G0mTpvr73LDVNofH1LpDhIyqg2CPd4A/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDU4/NDItMTIxOTg2NjI4/Mi5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/dpar1QYi6O3JMlkR0bh88IaWsNF-INlMYt1Qas21lYY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDU4/NDItMTIxOTg2NjI4/Mi5qcGVn.jpeg",
+    "id": 3181151,
+    "discogs_id": 3181151,
+    "title": "Fight For Your Cause",
+    "artist": "Pearl Jam",
+    "year": 1994,
+    "cover_image": "https://i.discogs.com/V6SjvyAnkuJa7pXQYoT2JVf5rTsq56iitKH3tcUyw20/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODEx/NTEtMTQzODQ2NjU2/Ny02MzQ3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/BSA8xWdSHokyBOnaSJfP5ytgLHH97Ouf-65lkd0Dm2g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODEx/NTEtMTQzODQ2NjU2/Ny02MzQ3LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Rock & Roll",
-      "Britpop"
+      "Grunge"
     ],
-    "label": "Epic",
-    "discogs_url": "https://www.discogs.com/release/1405842"
+    "label": "Octopus",
+    "discogs_url": "https://www.discogs.com/release/3181151"
   }
 }
