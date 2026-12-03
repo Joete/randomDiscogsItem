@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-03T03:33:23.694533+00:00",
+  "generated_at": "2026-12-03T12:10:37.061736+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1007909,
-    "discogs_id": 1007909,
-    "title": "We Are The Night",
-    "artist": "The Chemical Brothers",
-    "year": 2007,
-    "cover_image": "https://i.discogs.com/e_bdHr8D3qrT1GPUQEvRIGDbgf7jtfRD5AsPh_aYpf8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDc5/MDktMTY5NjQ0MjIz/Ny0yNjQzLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/rYKxXHXML9RGHnuMto8oEX73xfRpvQMP7lhkz_K9Ras/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDc5/MDktMTY5NjQ0MjIz/Ny0yNjQzLmpwZWc.jpeg",
+    "id": 1405842,
+    "discogs_id": 1405842,
+    "title": "Don't Believe The Truth",
+    "artist": "Oasis (2)",
+    "year": 2005,
+    "cover_image": "https://i.discogs.com/IJX9XtuzutE7G0mTpvr73LDVNofH1LpDhIyqg2CPd4A/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDU4/NDItMTIxOTg2NjI4/Mi5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/dpar1QYi6O3JMlkR0bh88IaWsNF-INlMYt1Qas21lYY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDU4/NDItMTIxOTg2NjI4/Mi5qcGVn.jpeg",
     "genres": [
-      "Electronic"
+      "Rock"
     ],
     "styles": [
-      "House",
-      "Electro",
-      "Big Beat"
+      "Rock & Roll",
+      "Britpop"
     ],
-    "label": "Freestyle Dust",
-    "discogs_url": "https://www.discogs.com/release/1007909"
+    "label": "Epic",
+    "discogs_url": "https://www.discogs.com/release/1405842"
   }
 }
