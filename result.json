@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-04T18:34:41.155229+00:00",
+  "generated_at": "2026-12-04T22:56:30.152818+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3653591,
-    "discogs_id": 3653591,
-    "title": "An Awesome Wave",
-    "artist": "Alt-J",
-    "year": 2012,
-    "cover_image": "https://i.discogs.com/b3PyRl5klpdI2kSDcyYkOuaXHhPHxDYgHGvvTxcDWuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/ypvcCyaK97ZlmI6X4Y97yfZOqqBvg7YHcxO8lCdv9Hg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
+    "id": 193517,
+    "discogs_id": 193517,
+    "title": "Kiss Me Kiss Me Kiss Me",
+    "artist": "The Cure",
+    "year": 1987,
+    "cover_image": "https://i.discogs.com/3R9OVau6s5NI0FjsKqp6b4cpnEdg9kv4WreHS98zgGc/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzUx/Ny0xNzI2NzYwMjMz/LTUzNzIuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/G_RJlr3FJ36XQgbY3EcAXy30yDuJZeep0rNoXEEhKZ4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzUx/Ny0xNzI2NzYwMjMz/LTUzNzIuanBlZw.jpeg",
     "genres": [
-      "Rock",
-      "Pop",
-      "Folk, World, & Country"
+      "Rock"
     ],
     "styles": [
-      "Folk Rock",
-      "Experimental"
+      "Alternative Rock",
+      "New Wave",
+      "Psychedelic Rock"
     ],
-    "label": "Infectious Music",
-    "discogs_url": "https://www.discogs.com/release/3653591"
+    "label": "Fiction Records",
+    "discogs_url": "https://www.discogs.com/release/193517"
   }
 }
