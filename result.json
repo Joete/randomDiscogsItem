@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-05T18:32:28.165757+00:00",
+  "generated_at": "2026-12-05T22:33:01.596813+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2074767,
-    "discogs_id": 2074767,
-    "title": "Damn I Wish I Was Your Lover",
-    "artist": "Sophie B. Hawkins",
-    "year": 1992,
-    "cover_image": "https://i.discogs.com/f2URaP2wpWS0BQRB4irJhD9stlbwuf3QtElhIEzbTJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzQ3/NjctMTM0NzgxNDUx/OC05NTcyLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/f7QavJRuXfWA5Eyn5J4X_2SXwdYcUL8UwZknyWNet54/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzQ3/NjctMTM0NzgxNDUx/OC05NTcyLmpwZWc.jpeg",
+    "id": 397098,
+    "discogs_id": 397098,
+    "title": "Stay On These Roads",
+    "artist": "a-ha",
+    "year": 1988,
+    "cover_image": "https://i.discogs.com/fGS5Hmk57huRuFx3jl3u829-l7SLinXK23Sxo0ubIVw/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzA5/OC0xNzY0NDkwMDY2/LTgxNjIuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/QSUuwSdXzLAjxinloWmdrjzAP5BCWH2aXA-krji62MA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzA5/OC0xNzY0NDkwMDY2/LTgxNjIuanBlZw.jpeg",
     "genres": [
-      "Electronic"
+      "Electronic",
+      "Pop"
     ],
     "styles": [
       "Synth-pop"
     ],
-    "label": "Columbia",
-    "discogs_url": "https://www.discogs.com/release/2074767"
+    "label": "Warner Bros. Records",
+    "discogs_url": "https://www.discogs.com/release/397098"
   }
 }
