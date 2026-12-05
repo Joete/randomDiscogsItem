@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-05T13:06:37.545032+00:00",
+  "generated_at": "2026-12-05T18:32:28.165757+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2924091,
-    "discogs_id": 2924091,
-    "title": "Paul's Boutique",
-    "artist": "Beastie Boys",
-    "year": 2009,
-    "cover_image": "https://i.discogs.com/QzVcsvXtroWq2Teq9ta1J_OC9CSc4hFxXKpY4lpENrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjQw/OTEtMTQwNTc2MTk3/NS01MjY1LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/lGkyPuwtPLEmCwMqOw6eOV8ub7j90hmUVB0EkpR-azw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjQw/OTEtMTQwNTc2MTk3/NS01MjY1LmpwZWc.jpeg",
+    "id": 2074767,
+    "discogs_id": 2074767,
+    "title": "Damn I Wish I Was Your Lover",
+    "artist": "Sophie B. Hawkins",
+    "year": 1992,
+    "cover_image": "https://i.discogs.com/f2URaP2wpWS0BQRB4irJhD9stlbwuf3QtElhIEzbTJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzQ3/NjctMTM0NzgxNDUx/OC05NTcyLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/f7QavJRuXfWA5Eyn5J4X_2SXwdYcUL8UwZknyWNet54/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzQ3/NjctMTM0NzgxNDUx/OC05NTcyLmpwZWc.jpeg",
     "genres": [
-      "Hip Hop"
+      "Electronic"
     ],
     "styles": [
-      "Cut-up/DJ",
-      "Hip Hop"
+      "Synth-pop"
     ],
-    "label": "Capitol Records",
-    "discogs_url": "https://www.discogs.com/release/2924091"
+    "label": "Columbia",
+    "discogs_url": "https://www.discogs.com/release/2074767"
   }
 }
