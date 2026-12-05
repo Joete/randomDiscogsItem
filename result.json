@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-04T22:56:30.152818+00:00",
+  "generated_at": "2026-12-05T13:06:37.545032+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 193517,
-    "discogs_id": 193517,
-    "title": "Kiss Me Kiss Me Kiss Me",
-    "artist": "The Cure",
-    "year": 1987,
-    "cover_image": "https://i.discogs.com/3R9OVau6s5NI0FjsKqp6b4cpnEdg9kv4WreHS98zgGc/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzUx/Ny0xNzI2NzYwMjMz/LTUzNzIuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/G_RJlr3FJ36XQgbY3EcAXy30yDuJZeep0rNoXEEhKZ4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzUx/Ny0xNzI2NzYwMjMz/LTUzNzIuanBlZw.jpeg",
+    "id": 2924091,
+    "discogs_id": 2924091,
+    "title": "Paul's Boutique",
+    "artist": "Beastie Boys",
+    "year": 2009,
+    "cover_image": "https://i.discogs.com/QzVcsvXtroWq2Teq9ta1J_OC9CSc4hFxXKpY4lpENrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjQw/OTEtMTQwNTc2MTk3/NS01MjY1LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/lGkyPuwtPLEmCwMqOw6eOV8ub7j90hmUVB0EkpR-azw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjQw/OTEtMTQwNTc2MTk3/NS01MjY1LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Hip Hop"
     ],
     "styles": [
-      "Alternative Rock",
-      "New Wave",
-      "Psychedelic Rock"
+      "Cut-up/DJ",
+      "Hip Hop"
     ],
-    "label": "Fiction Records",
-    "discogs_url": "https://www.discogs.com/release/193517"
+    "label": "Capitol Records",
+    "discogs_url": "https://www.discogs.com/release/2924091"
   }
 }
