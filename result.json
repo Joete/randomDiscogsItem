@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-06T18:25:08.389743+00:00",
+  "generated_at": "2026-12-06T22:33:57.213962+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 579651,
-    "discogs_id": 579651,
-    "title": "Greatest Hits",
-    "artist": "War",
-    "year": 1976,
-    "cover_image": "https://i.discogs.com/dqraUC4WUxeaNSa7ZpT6dA169hy_5ecAidy8JHJyFs0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTY1/MS0xNzEzODE4MzY2/LTM4OTUuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/KxBEqYeRJgS97zQzG6leSYI9devXzy6Iv7_4YCmWVdI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTY1/MS0xNzEzODE4MzY2/LTM4OTUuanBlZw.jpeg",
+    "id": 853129,
+    "discogs_id": 853129,
+    "title": "Nico",
+    "artist": "Blind Melon",
+    "year": 1996,
+    "cover_image": "https://i.discogs.com/nkqNaewYya-QrNakGETVaupNvUzpSOENzsfIFuHq2Rc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzEy/OS0xMTY3Mzk2Nzkx/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/YzXWAiQD5e5ccb5_kfOPQw3ZRgGq--zmsEfdO7AJ58I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzEy/OS0xMTY3Mzk2Nzkx/LmpwZWc.jpeg",
     "genres": [
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Rhythm & Blues",
-      "Funk",
-      "Disco"
+      "Alternative Rock",
+      "Acoustic"
     ],
-    "label": "United Artists Records",
-    "discogs_url": "https://www.discogs.com/release/579651"
+    "label": "Capitol Records",
+    "discogs_url": "https://www.discogs.com/release/853129"
   }
 }
