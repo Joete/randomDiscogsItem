@@ -1,26 +1,23 @@
 {
-  "generated_at": "2026-12-06T13:03:11.910956+00:00",
+  "generated_at": "2026-12-06T18:25:08.389743+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 377200,
-    "discogs_id": 377200,
-    "title": "NME In Association With War Child Presents 1 Love",
-    "artist": "Various",
-    "year": 2002,
-    "cover_image": "https://i.discogs.com/X9TH-qSRf-Pndphp0acOWE15z9gfEhekHm1cQk0liUY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzIw/MC0xNzUwOTUwNjMx/LTYzODQuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/Nl0XJfyekJW1khqvRtuZbgxoUqbTCgJ4eF9T68Ehhl4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzIw/MC0xNzUwOTUwNjMx/LTYzODQuanBlZw.jpeg",
+    "id": 579651,
+    "discogs_id": 579651,
+    "title": "Greatest Hits",
+    "artist": "War",
+    "year": 1976,
+    "cover_image": "https://i.discogs.com/dqraUC4WUxeaNSa7ZpT6dA169hy_5ecAidy8JHJyFs0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTY1/MS0xNzEzODE4MzY2/LTM4OTUuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/KxBEqYeRJgS97zQzG6leSYI9devXzy6Iv7_4YCmWVdI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTY1/MS0xNzEzODE4MzY2/LTM4OTUuanBlZw.jpeg",
     "genres": [
-      "Electronic",
-      "Rock"
+      "Funk / Soul"
     ],
     "styles": [
-      "Alternative Rock",
-      "Dub",
-      "Downtempo",
-      "Big Beat",
-      "Britpop"
+      "Rhythm & Blues",
+      "Funk",
+      "Disco"
     ],
-    "label": "New Musical Express",
-    "discogs_url": "https://www.discogs.com/release/377200"
+    "label": "United Artists Records",
+    "discogs_url": "https://www.discogs.com/release/579651"
   }
 }
