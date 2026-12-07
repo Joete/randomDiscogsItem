@@ -1,21 +1,24 @@
 {
-  "generated_at": "2026-12-07T14:54:12.641722+00:00",
+  "generated_at": "2026-12-07T23:28:23.696892+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 9767429,
-    "discogs_id": 9767429,
-    "title": "I'm New Here",
-    "artist": "Gil Scott-Heron",
-    "year": 2016,
-    "cover_image": "https://i.discogs.com/Dk7Va2IjV9oR7x6L7a3nng_OYw5vdezEOYj86kfIjeA/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njc0/MjktMTYyNzkzNTYz/NS03NzEyLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/iAfdOIFqGlBVkbk_j0kSM3sHUvGPAP6cYGbrmn0I0as/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njc0/MjktMTYyNzkzNTYz/NS03NzEyLmpwZWc.jpeg",
+    "id": 2360399,
+    "discogs_id": 2360399,
+    "title": "Concert - The Cure Live",
+    "artist": "The Cure",
+    "year": 0,
+    "cover_image": "https://i.discogs.com/bS8asTTo0yVSfOq4WX-g8C2t5rLxtRcXglseRntM724/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjAz/OTktMTMwNzM1MjY3/Mi5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/tZrnbf27xAgE5-G28FpF9i6kdszF9qmSSPN7-f72fgQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjAz/OTktMTMwNzM1MjY3/Mi5qcGVn.jpeg",
     "genres": [
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Soul"
+      "New Wave",
+      "Post-Punk",
+      "Synth-pop",
+      "Goth Rock"
     ],
-    "label": "XL Recordings",
-    "discogs_url": "https://www.discogs.com/release/9767429"
+    "label": "Metronome",
+    "discogs_url": "https://www.discogs.com/release/2360399"
   }
 }
