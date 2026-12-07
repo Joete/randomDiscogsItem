@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-06T22:33:57.213962+00:00",
+  "generated_at": "2026-12-07T14:54:12.641722+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 853129,
-    "discogs_id": 853129,
-    "title": "Nico",
-    "artist": "Blind Melon",
-    "year": 1996,
-    "cover_image": "https://i.discogs.com/nkqNaewYya-QrNakGETVaupNvUzpSOENzsfIFuHq2Rc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzEy/OS0xMTY3Mzk2Nzkx/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/YzXWAiQD5e5ccb5_kfOPQw3ZRgGq--zmsEfdO7AJ58I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MzEy/OS0xMTY3Mzk2Nzkx/LmpwZWc.jpeg",
+    "id": 9767429,
+    "discogs_id": 9767429,
+    "title": "I'm New Here",
+    "artist": "Gil Scott-Heron",
+    "year": 2016,
+    "cover_image": "https://i.discogs.com/Dk7Va2IjV9oR7x6L7a3nng_OYw5vdezEOYj86kfIjeA/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njc0/MjktMTYyNzkzNTYz/NS03NzEyLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/iAfdOIFqGlBVkbk_j0kSM3sHUvGPAP6cYGbrmn0I0as/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njc0/MjktMTYyNzkzNTYz/NS03NzEyLmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Funk / Soul"
     ],
     "styles": [
-      "Alternative Rock",
-      "Acoustic"
+      "Soul"
     ],
-    "label": "Capitol Records",
-    "discogs_url": "https://www.discogs.com/release/853129"
+    "label": "XL Recordings",
+    "discogs_url": "https://www.discogs.com/release/9767429"
   }
 }
