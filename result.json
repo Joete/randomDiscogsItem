@@ -1,24 +1,21 @@
 {
-  "generated_at": "2026-12-07T23:28:23.696892+00:00",
+  "generated_at": "2026-12-08T04:45:05.426098+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2360399,
-    "discogs_id": 2360399,
-    "title": "Concert - The Cure Live",
-    "artist": "The Cure",
-    "year": 0,
-    "cover_image": "https://i.discogs.com/bS8asTTo0yVSfOq4WX-g8C2t5rLxtRcXglseRntM724/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjAz/OTktMTMwNzM1MjY3/Mi5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/tZrnbf27xAgE5-G28FpF9i6kdszF9qmSSPN7-f72fgQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjAz/OTktMTMwNzM1MjY3/Mi5qcGVn.jpeg",
+    "id": 2660809,
+    "discogs_id": 2660809,
+    "title": "Best Of Pixies (Wave Of Mutilation)",
+    "artist": "Pixies",
+    "year": 2011,
+    "cover_image": "https://i.discogs.com/H7nH3t5RbXg4xsV5yVp4en0_HCsRamBcVqOOKK4Dmg8/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjA4/MDktMTI5NTQ3NjYx/MS5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/lOTKycO-D7CulKyXa1HsKS1lqWsPSb_DLgrM8-BsX5c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjA4/MDktMTI5NTQ3NjYx/MS5qcGVn.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "New Wave",
-      "Post-Punk",
-      "Synth-pop",
-      "Goth Rock"
+      "Alternative Rock"
     ],
-    "label": "Metronome",
-    "discogs_url": "https://www.discogs.com/release/2360399"
+    "label": "4AD",
+    "discogs_url": "https://www.discogs.com/release/2660809"
   }
 }
