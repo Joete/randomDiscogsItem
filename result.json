@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-08T15:17:13.891775+00:00",
+  "generated_at": "2026-12-08T21:39:25.724042+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 7579894,
-    "discogs_id": 7579894,
-    "title": "Out",
-    "artist": "Die Nerven",
-    "year": 2015,
-    "cover_image": "https://i.discogs.com/WX1BoYfHaLrdLKveVCgw9qQGMubcJS3OgkeJm9xrKEM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk4/OTQtMTQ0NDQ2OTk2/Ny01Mjk3LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/z-xFCuMLNV_wKfV73MJFUY2Y_TdR4NO1EUvVH4KRBAQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk4/OTQtMTQ0NDQ2OTk2/Ny01Mjk3LmpwZWc.jpeg",
+    "id": 1185356,
+    "discogs_id": 1185356,
+    "title": "Wonsaponatime",
+    "artist": "John Lennon",
+    "year": 1998,
+    "cover_image": "https://i.discogs.com/7aa9FN6Hc-ESFOZlGosQ-EadiSsRgGjpLcO7BYSwBQY/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODUz/NTYtMTU0ODA5NzQx/MC00NzE1LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/rurYFrJYz1gw6NE-VIDLs9EazwYfeQom41VFIG7CNSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODUz/NTYtMTU0ODA5NzQx/MC00NzE1LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Rock",
+      "Pop"
     ],
     "styles": [
-      "Punk",
-      "New Wave"
+      "Art Rock",
+      "Pop Rock"
     ],
-    "label": "Glitterhouse Records",
-    "discogs_url": "https://www.discogs.com/release/7579894"
+    "label": "Capitol Records",
+    "discogs_url": "https://www.discogs.com/release/1185356"
   }
 }
