@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-08T04:45:05.426098+00:00",
+  "generated_at": "2026-12-08T15:17:13.891775+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2660809,
-    "discogs_id": 2660809,
-    "title": "Best Of Pixies (Wave Of Mutilation)",
-    "artist": "Pixies",
-    "year": 2011,
-    "cover_image": "https://i.discogs.com/H7nH3t5RbXg4xsV5yVp4en0_HCsRamBcVqOOKK4Dmg8/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjA4/MDktMTI5NTQ3NjYx/MS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/lOTKycO-D7CulKyXa1HsKS1lqWsPSb_DLgrM8-BsX5c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjA4/MDktMTI5NTQ3NjYx/MS5qcGVn.jpeg",
+    "id": 7579894,
+    "discogs_id": 7579894,
+    "title": "Out",
+    "artist": "Die Nerven",
+    "year": 2015,
+    "cover_image": "https://i.discogs.com/WX1BoYfHaLrdLKveVCgw9qQGMubcJS3OgkeJm9xrKEM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk4/OTQtMTQ0NDQ2OTk2/Ny01Mjk3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/z-xFCuMLNV_wKfV73MJFUY2Y_TdR4NO1EUvVH4KRBAQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk4/OTQtMTQ0NDQ2OTk2/Ny01Mjk3LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Alternative Rock"
+      "Punk",
+      "New Wave"
     ],
-    "label": "4AD",
-    "discogs_url": "https://www.discogs.com/release/2660809"
+    "label": "Glitterhouse Records",
+    "discogs_url": "https://www.discogs.com/release/7579894"
   }
 }
