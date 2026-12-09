@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-09T01:35:02.930131+00:00",
+  "generated_at": "2026-12-09T17:44:24.917427+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 893164,
-    "discogs_id": 893164,
-    "title": "Sign \"O\" The Times",
-    "artist": "Prince",
-    "year": 1987,
-    "cover_image": "https://i.discogs.com/VMVZMjsgXzOILe1Ajzcveglz34MtyXfnSEdJ0nwLKrc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MzE2/NC0xNDExNTA3MzUz/LTQzMDIuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/IVjqZZf-2_GWTOi1_pxuTQwLiBwOhWHY8Imo7VqAaPo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MzE2/NC0xNDExNTA3MzUz/LTQzMDIuanBlZw.jpeg",
+    "id": 795720,
+    "discogs_id": 795720,
+    "title": "No Balance Palace",
+    "artist": "Kashmir (2)",
+    "year": 2005,
+    "cover_image": "https://i.discogs.com/VCLZdL4rerCahpg7NcgdbJ3jWSH-RrdAtqdZPVersR4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTcy/MC0xNTYxNDU4MDc1/LTc0NDUuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/aWoI64KrMqNAKWlywXNylgOlV2SQRxru7uvEZOhFaQ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTcy/MC0xNTYxNDU4MDc1/LTc0NDUuanBlZw.jpeg",
     "genres": [
-      "Rock",
-      "Funk / Soul",
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Minneapolis Sound",
-      "Funk",
-      "Pop Rock"
+      "Alternative Rock"
     ],
-    "label": "Paisley Park",
-    "discogs_url": "https://www.discogs.com/release/893164"
+    "label": "Columbia",
+    "discogs_url": "https://www.discogs.com/release/795720"
   }
 }
