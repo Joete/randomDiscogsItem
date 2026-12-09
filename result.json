@@ -1,23 +1,25 @@
 {
-  "generated_at": "2026-12-08T21:39:25.724042+00:00",
+  "generated_at": "2026-12-09T01:35:02.930131+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1185356,
-    "discogs_id": 1185356,
-    "title": "Wonsaponatime",
-    "artist": "John Lennon",
-    "year": 1998,
-    "cover_image": "https://i.discogs.com/7aa9FN6Hc-ESFOZlGosQ-EadiSsRgGjpLcO7BYSwBQY/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODUz/NTYtMTU0ODA5NzQx/MC00NzE1LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/rurYFrJYz1gw6NE-VIDLs9EazwYfeQom41VFIG7CNSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODUz/NTYtMTU0ODA5NzQx/MC00NzE1LmpwZWc.jpeg",
+    "id": 893164,
+    "discogs_id": 893164,
+    "title": "Sign \"O\" The Times",
+    "artist": "Prince",
+    "year": 1987,
+    "cover_image": "https://i.discogs.com/VMVZMjsgXzOILe1Ajzcveglz34MtyXfnSEdJ0nwLKrc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MzE2/NC0xNDExNTA3MzUz/LTQzMDIuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/IVjqZZf-2_GWTOi1_pxuTQwLiBwOhWHY8Imo7VqAaPo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MzE2/NC0xNDExNTA3MzUz/LTQzMDIuanBlZw.jpeg",
     "genres": [
       "Rock",
+      "Funk / Soul",
       "Pop"
     ],
     "styles": [
-      "Art Rock",
+      "Minneapolis Sound",
+      "Funk",
       "Pop Rock"
     ],
-    "label": "Capitol Records",
-    "discogs_url": "https://www.discogs.com/release/1185356"
+    "label": "Paisley Park",
+    "discogs_url": "https://www.discogs.com/release/893164"
   }
 }
