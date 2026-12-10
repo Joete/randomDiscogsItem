@@ -1,24 +1,22 @@
 {
-  "generated_at": "2026-12-10T00:28:30.786234+00:00",
+  "generated_at": "2026-12-10T06:01:32.694452+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3653591,
-    "discogs_id": 3653591,
-    "title": "An Awesome Wave",
-    "artist": "Alt-J",
-    "year": 2012,
-    "cover_image": "https://i.discogs.com/b3PyRl5klpdI2kSDcyYkOuaXHhPHxDYgHGvvTxcDWuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/ypvcCyaK97ZlmI6X4Y97yfZOqqBvg7YHcxO8lCdv9Hg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
+    "id": 8010644,
+    "discogs_id": 8010644,
+    "title": "Tortoise",
+    "artist": "Tortoise",
+    "year": 2016,
+    "cover_image": "https://i.discogs.com/7qW98iIM66vsmGOK3yEjTHNnmiX04y-7hJ-0Q2IlWCw/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMTA2/NDQtMTQ1MzQyODYz/OC03NDIzLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/4C4v14huRR3amrITPikKe_2CXPtrPLK3OHnNfYa-MlA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMTA2/NDQtMTQ1MzQyODYz/OC03NDIzLmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Pop",
-      "Folk, World, & Country"
+      "Electronic",
+      "Rock"
     ],
     "styles": [
-      "Folk Rock",
-      "Experimental"
+      "Post Rock"
     ],
-    "label": "Infectious Music",
-    "discogs_url": "https://www.discogs.com/release/3653591"
+    "label": "Thrill Jockey",
+    "discogs_url": "https://www.discogs.com/release/8010644"
   }
 }
