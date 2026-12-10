@@ -1,21 +1,24 @@
 {
-  "generated_at": "2026-12-09T17:44:24.917427+00:00",
+  "generated_at": "2026-12-10T00:28:30.786234+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 795720,
-    "discogs_id": 795720,
-    "title": "No Balance Palace",
-    "artist": "Kashmir (2)",
-    "year": 2005,
-    "cover_image": "https://i.discogs.com/VCLZdL4rerCahpg7NcgdbJ3jWSH-RrdAtqdZPVersR4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTcy/MC0xNTYxNDU4MDc1/LTc0NDUuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/aWoI64KrMqNAKWlywXNylgOlV2SQRxru7uvEZOhFaQ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTcy/MC0xNTYxNDU4MDc1/LTc0NDUuanBlZw.jpeg",
+    "id": 3653591,
+    "discogs_id": 3653591,
+    "title": "An Awesome Wave",
+    "artist": "Alt-J",
+    "year": 2012,
+    "cover_image": "https://i.discogs.com/b3PyRl5klpdI2kSDcyYkOuaXHhPHxDYgHGvvTxcDWuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/ypvcCyaK97ZlmI6X4Y97yfZOqqBvg7YHcxO8lCdv9Hg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM1/OTEtMTQwMTM2OTk3/OC04MzIyLmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Rock",
+      "Pop",
+      "Folk, World, & Country"
     ],
     "styles": [
-      "Alternative Rock"
+      "Folk Rock",
+      "Experimental"
     ],
-    "label": "Columbia",
-    "discogs_url": "https://www.discogs.com/release/795720"
+    "label": "Infectious Music",
+    "discogs_url": "https://www.discogs.com/release/3653591"
   }
 }
