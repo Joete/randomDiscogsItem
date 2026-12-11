@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-10T19:23:00.677251+00:00",
+  "generated_at": "2026-12-11T02:58:08.133397+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 25842,
-    "discogs_id": 25842,
-    "title": "Wake Me Up Before You Go-Go",
-    "artist": "Wham!",
-    "year": 1984,
-    "cover_image": "https://i.discogs.com/JD4N8LRN_prJbs22FcI1yFkh-oYCv3sTpoRhaUyZGXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODQy/LTExNDQ1MjcwMDYu/anBlZw.jpeg",
-    "thumb": "https://i.discogs.com/UH_fZ8v_3UBnRRK26MFkkUADRNIMQpfQMirxHCvGny8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODQy/LTExNDQ1MjcwMDYu/anBlZw.jpeg",
+    "id": 14212648,
+    "discogs_id": 14212648,
+    "title": "Ode To Joy",
+    "artist": "Wilco",
+    "year": 2019,
+    "cover_image": "https://i.discogs.com/MK_8uwqVsc3dvWBcIMOS4_xbYQ5JG9pX3PRdM1yCIAA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjEy/NjQ4LTE1Njk5NjM3/NjctNDM2MC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/5TMr_3vYiH6oeyi65nz4bI_BcqVu3Yr39jRPhcAINTY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjEy/NjQ4LTE1Njk5NjM3/NjctNDM2MC5qcGVn.jpeg",
     "genres": [
-      "Pop"
+      "Rock",
+      "Folk, World, & Country"
     ],
     "styles": [],
-    "label": "Epic",
-    "discogs_url": "https://www.discogs.com/release/25842"
+    "label": "dBpm Records",
+    "discogs_url": "https://www.discogs.com/release/14212648"
   }
 }
