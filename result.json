@@ -1,20 +1,22 @@
 {
-  "generated_at": "2026-12-11T02:58:08.133397+00:00",
+  "generated_at": "2026-12-11T07:53:11.532178+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 14212648,
-    "discogs_id": 14212648,
-    "title": "Ode To Joy",
-    "artist": "Wilco",
-    "year": 2019,
-    "cover_image": "https://i.discogs.com/MK_8uwqVsc3dvWBcIMOS4_xbYQ5JG9pX3PRdM1yCIAA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjEy/NjQ4LTE1Njk5NjM3/NjctNDM2MC5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/5TMr_3vYiH6oeyi65nz4bI_BcqVu3Yr39jRPhcAINTY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjEy/NjQ4LTE1Njk5NjM3/NjctNDM2MC5qcGVn.jpeg",
+    "id": 1152157,
+    "discogs_id": 1152157,
+    "title": "And All That Could Have Been. Live",
+    "artist": "Nine Inch Nails",
+    "year": 2002,
+    "cover_image": "https://i.discogs.com/BLAil2T1DszwTy4b-BAEpYaaHPl--Pju_iWnDhw9wsU/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIx/NTctMTcwMjgxMjAy/OS0yNTAzLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/f7L2xfLnkI_-uuk9UP-v81Q7G2jKcXH9T87yBy1MUw0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIx/NTctMTcwMjgxMjAy/OS0yNTAzLmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Folk, World, & Country"
+      "Rock"
     ],
-    "styles": [],
-    "label": "dBpm Records",
-    "discogs_url": "https://www.discogs.com/release/14212648"
+    "styles": [
+      "Alternative Rock",
+      "Industrial"
+    ],
+    "label": "Nothing Records",
+    "discogs_url": "https://www.discogs.com/release/1152157"
   }
 }
