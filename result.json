@@ -1,24 +1,22 @@
 {
-  "generated_at": "2026-12-12T07:58:02.031732+00:00",
+  "generated_at": "2026-12-12T19:23:52.679679+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 33663000,
-    "discogs_id": 33663000,
-    "title": "Time Flies... 1994-2009",
-    "artist": "Oasis (2)",
-    "year": 2025,
-    "cover_image": "https://i.discogs.com/kyv0dTYvXHni-SGHSH81u4ZtFvlbXIMfIZDpjl6TT_I/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjYz/MDAwLTE3NDQzNTEx/ODEtNDk1MC5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/PZFt1xFleJE4HB9dyPmeNpt1YfDHZLQ4ZNNzv1hOYkw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjYz/MDAwLTE3NDQzNTEx/ODEtNDk1MC5qcGVn.jpeg",
+    "id": 395609,
+    "discogs_id": 395609,
+    "title": "Beauty And The Beat",
+    "artist": "Go-Go's",
+    "year": 1981,
+    "cover_image": "https://i.discogs.com/MDFpSv2UuC0fE95Xdh9madOlBuZce9pDkYsEZjBFuZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/OS0xMjc5OTIyMDAy/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/PNHYCxCZ5Rs7OOFzJqHOM-u1FK54WjA6CSLXeazYimI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/OS0xMjc5OTIyMDAy/LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Rock & Roll",
-      "Indie Rock",
-      "Alternative Rock",
-      "Britpop"
+      "Pop Rock",
+      "New Wave"
     ],
-    "label": "Big Brother",
-    "discogs_url": "https://www.discogs.com/release/33663000"
+    "label": "I.R.S. Records",
+    "discogs_url": "https://www.discogs.com/release/395609"
   }
 }
