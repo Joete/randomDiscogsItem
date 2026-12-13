@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-13T06:10:28.307975+00:00",
+  "generated_at": "2026-12-13T18:55:26.436159+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 489172,
-    "discogs_id": 489172,
-    "title": "The Lioness",
-    "artist": "Songs: Ohia",
-    "year": 0,
-    "cover_image": "https://i.discogs.com/k1Brb803FN8W7uM_8PnQ7S_hRcMQpghWDdEWEW5ICQk/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTE3/Mi0xMTIyMTg3MTU2/LmpwZw.jpeg",
-    "thumb": "https://i.discogs.com/415rewlgHGCH3MZmT3TDnnC1rKuFVyB_rwDYdsE4HQU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTE3/Mi0xMTIyMTg3MTU2/LmpwZw.jpeg",
+    "id": 3023709,
+    "discogs_id": 3023709,
+    "title": "Vanishing Point",
+    "artist": "Primal Scream",
+    "year": 2011,
+    "cover_image": "https://i.discogs.com/TAY8kd_dILcxr5B_LrG6Y2QdV4GjJ1YIGcUT9NJJ8y4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjM3/MDktMTMxMjIwNDY3/NS5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/nKu4V4U83VKp6MbQjOFL6_Rtib-iydDRMftKX_jyU3M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjM3/MDktMTMxMjIwNDY3/NS5qcGVn.jpeg",
     "genres": [
-      "Rock"
+      "Electronic"
     ],
     "styles": [
-      "Folk Rock",
-      "Indie Rock"
+      "Dub",
+      "Downtempo",
+      "Big Beat"
     ],
-    "label": "Secretly Canadian",
-    "discogs_url": "https://www.discogs.com/release/489172"
+    "label": "Music On Vinyl",
+    "discogs_url": "https://www.discogs.com/release/3023709"
   }
 }
