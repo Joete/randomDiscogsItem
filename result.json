@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-13T01:41:42.061175+00:00",
+  "generated_at": "2026-12-13T06:10:28.307975+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 354547,
-    "discogs_id": 354547,
-    "title": "I Changed My Mind",
-    "artist": "Quannum MC's, Lyrics Born, The Poets Of Rhythm",
-    "year": 1999,
-    "cover_image": "https://i.discogs.com/fUqjxgH_yAindUZR9Pwcv_gDAqP9YLYQelJMLROvugA/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU0/Ny0xMjczNjgzNzYx/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/X8Vd9SFpY0QPKw7I3pts1Hns2lfTDwe7tt8-3rrL4gg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU0/Ny0xMjczNjgzNzYx/LmpwZWc.jpeg",
+    "id": 489172,
+    "discogs_id": 489172,
+    "title": "The Lioness",
+    "artist": "Songs: Ohia",
+    "year": 0,
+    "cover_image": "https://i.discogs.com/k1Brb803FN8W7uM_8PnQ7S_hRcMQpghWDdEWEW5ICQk/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTE3/Mi0xMTIyMTg3MTU2/LmpwZw.jpeg",
+    "thumb": "https://i.discogs.com/415rewlgHGCH3MZmT3TDnnC1rKuFVyB_rwDYdsE4HQU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTE3/Mi0xMTIyMTg3MTU2/LmpwZw.jpeg",
     "genres": [
-      "Electronic",
-      "Hip Hop"
+      "Rock"
     ],
     "styles": [
-      "Trip Hop",
-      "Downtempo"
+      "Folk Rock",
+      "Indie Rock"
     ],
-    "label": "Mo Wax",
-    "discogs_url": "https://www.discogs.com/release/354547"
+    "label": "Secretly Canadian",
+    "discogs_url": "https://www.discogs.com/release/489172"
   }
 }
