@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-12T19:23:52.679679+00:00",
+  "generated_at": "2026-12-13T01:41:42.061175+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 395609,
-    "discogs_id": 395609,
-    "title": "Beauty And The Beat",
-    "artist": "Go-Go's",
-    "year": 1981,
-    "cover_image": "https://i.discogs.com/MDFpSv2UuC0fE95Xdh9madOlBuZce9pDkYsEZjBFuZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/OS0xMjc5OTIyMDAy/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/PNHYCxCZ5Rs7OOFzJqHOM-u1FK54WjA6CSLXeazYimI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/OS0xMjc5OTIyMDAy/LmpwZWc.jpeg",
+    "id": 354547,
+    "discogs_id": 354547,
+    "title": "I Changed My Mind",
+    "artist": "Quannum MC's, Lyrics Born, The Poets Of Rhythm",
+    "year": 1999,
+    "cover_image": "https://i.discogs.com/fUqjxgH_yAindUZR9Pwcv_gDAqP9YLYQelJMLROvugA/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU0/Ny0xMjczNjgzNzYx/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/X8Vd9SFpY0QPKw7I3pts1Hns2lfTDwe7tt8-3rrL4gg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU0/Ny0xMjczNjgzNzYx/LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Electronic",
+      "Hip Hop"
     ],
     "styles": [
-      "Pop Rock",
-      "New Wave"
+      "Trip Hop",
+      "Downtempo"
     ],
-    "label": "I.R.S. Records",
-    "discogs_url": "https://www.discogs.com/release/395609"
+    "label": "Mo Wax",
+    "discogs_url": "https://www.discogs.com/release/354547"
   }
 }
