@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-14T01:29:23.266186+00:00",
+  "generated_at": "2026-12-14T05:59:52.826935+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 73781,
-    "discogs_id": 73781,
-    "title": "Word Up!",
-    "artist": "Cameo",
-    "year": 1986,
-    "cover_image": "https://i.discogs.com/NF_qAwC8xVNHvNsks1lY7J93zHYMlCfMe41owhBcIOE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzgx/LTE0OTMxMTE3NjQt/MTUzOC5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/k7Xso66zH2sunqhtdhkcwmLg7FzvI6Qk-7aoIyquVU8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzgx/LTE0OTMxMTE3NjQt/MTUzOC5qcGVn.jpeg",
+    "id": 367912,
+    "discogs_id": 367912,
+    "title": "Is This It",
+    "artist": "The Strokes",
+    "year": 2001,
+    "cover_image": "https://i.discogs.com/LVQVOgVYXIu5hB11bHndNXsjcKzcupnnPzmjTlPDu6U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzkx/Mi0xMTUxMTMxNTcx/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/P6TpRi5TcOd3XWqQKaIYAK3j_GoFrYzJw85TP-vL1KM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzkx/Mi0xMTUxMTMxNTcx/LmpwZWc.jpeg",
     "genres": [
-      "Electronic",
-      "Hip Hop",
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Funk",
-      "Electro"
+      "Garage Rock",
+      "Indie Rock",
+      "Alternative Rock"
     ],
-    "label": "Mercury",
-    "discogs_url": "https://www.discogs.com/release/73781"
+    "label": "RCA",
+    "discogs_url": "https://www.discogs.com/release/367912"
   }
 }
