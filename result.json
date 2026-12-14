@@ -1,23 +1,24 @@
 {
-  "generated_at": "2026-12-13T18:55:26.436159+00:00",
+  "generated_at": "2026-12-14T01:29:23.266186+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3023709,
-    "discogs_id": 3023709,
-    "title": "Vanishing Point",
-    "artist": "Primal Scream",
-    "year": 2011,
-    "cover_image": "https://i.discogs.com/TAY8kd_dILcxr5B_LrG6Y2QdV4GjJ1YIGcUT9NJJ8y4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjM3/MDktMTMxMjIwNDY3/NS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/nKu4V4U83VKp6MbQjOFL6_Rtib-iydDRMftKX_jyU3M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjM3/MDktMTMxMjIwNDY3/NS5qcGVn.jpeg",
+    "id": 73781,
+    "discogs_id": 73781,
+    "title": "Word Up!",
+    "artist": "Cameo",
+    "year": 1986,
+    "cover_image": "https://i.discogs.com/NF_qAwC8xVNHvNsks1lY7J93zHYMlCfMe41owhBcIOE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzgx/LTE0OTMxMTE3NjQt/MTUzOC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/k7Xso66zH2sunqhtdhkcwmLg7FzvI6Qk-7aoIyquVU8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzgx/LTE0OTMxMTE3NjQt/MTUzOC5qcGVn.jpeg",
     "genres": [
-      "Electronic"
+      "Electronic",
+      "Hip Hop",
+      "Funk / Soul"
     ],
     "styles": [
-      "Dub",
-      "Downtempo",
-      "Big Beat"
+      "Funk",
+      "Electro"
     ],
-    "label": "Music On Vinyl",
-    "discogs_url": "https://www.discogs.com/release/3023709"
+    "label": "Mercury",
+    "discogs_url": "https://www.discogs.com/release/73781"
   }
 }
