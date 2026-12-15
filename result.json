@@ -1,34 +1,21 @@
 {
-  "generated_at": "2026-12-14T20:34:32.872172+00:00",
+  "generated_at": "2026-12-15T07:12:44.853118+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 4998376,
-    "discogs_id": 4998376,
-    "title": "Hot Pop",
-    "artist": "Various",
-    "year": 1975,
-    "cover_image": "https://i.discogs.com/Qc8xvdLBM9mCQTuQUOzG-WulANQTpnv5rK7oX7TntbQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTgz/NzYtMTQzODgxMTEz/MS0zMzc3LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/1HbvmU-KzELqhqE1wFsFYYfvAD5rDQCcUHvGn_Vk0Rc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTgz/NzYtMTQzODgxMTEz/MS0zMzc3LmpwZWc.jpeg",
+    "id": 6753325,
+    "discogs_id": 6753325,
+    "title": "Alles Klar Auf Der Andrea Doria",
+    "artist": "Udo Lindenberg Und Das Panikorchester",
+    "year": 0,
+    "cover_image": "https://i.discogs.com/RBxLNezh9IrmU-TmspdsXfcyIjtekkEuxNYn4t6SECQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTMz/MjUtMTQyNTkxNDM1/OS02Njc5LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/XzrC2Ih7YXShQoOh7G4F6zePLGs2plBUMN4QSUFCa74/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NTMz/MjUtMTQyNTkxNDM1/OS02Njc5LmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Funk / Soul",
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Pop Rock",
-      "Glam",
-      "Symphonic Rock",
-      "Rock & Roll",
-      "Folk Rock",
-      "Hard Rock",
-      "Prog Rock",
-      "Funk",
-      "Acid Rock",
-      "Psychedelic Rock",
-      "Soft Rock",
-      "Bubblegum"
+      "Classic Rock"
     ],
-    "label": "Mal Sondock Music Productions",
-    "discogs_url": "https://www.discogs.com/release/4998376"
+    "label": "Telefunken",
+    "discogs_url": "https://www.discogs.com/release/6753325"
   }
 }
