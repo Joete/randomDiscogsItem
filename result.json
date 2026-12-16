@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-16T04:37:07.754486+00:00",
+  "generated_at": "2026-12-16T07:35:34.503058+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 5745562,
-    "discogs_id": 5745562,
-    "title": "Sound Affects",
-    "artist": "The Jam",
-    "year": 2014,
-    "cover_image": "https://i.discogs.com/J05aCs5QGVnYEx4AsEgef_O1p95HJlkxrbSAjTJeBcY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDU1/NjItMTYxMTkzMTM5/MC05NjY2LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/bFb7G1k8mTPCFX_iDbk0Axk_9oHMLI0WjcL3IUbGaoQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDU1/NjItMTYxMTkzMTM5/MC05NjY2LmpwZWc.jpeg",
+    "id": 1222645,
+    "discogs_id": 1222645,
+    "title": "A Ghost Is Born",
+    "artist": "Wilco",
+    "year": 0,
+    "cover_image": "https://i.discogs.com/JmzhhqceNwmae4AJRmh4GPEcCG7m8j1Yeagt8Te920U/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/NDUtMTM0NjQ4Nzg3/NS03MTMwLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/k1wvoQ4JiZDzBzi1jDXvcwpTpqMdV-xcPQcD02wpB-A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/NDUtMTM0NjQ4Nzg3/NS03MTMwLmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Mod"
+      "Alternative Rock",
+      "Country Rock"
     ],
-    "label": "Polydor",
-    "discogs_url": "https://www.discogs.com/release/5745562"
+    "label": "Nonesuch",
+    "discogs_url": "https://www.discogs.com/release/1222645"
   }
 }
