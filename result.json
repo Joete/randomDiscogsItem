@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-16T15:11:47.375112+00:00",
+  "generated_at": "2026-12-16T19:44:26.088192+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 9680726,
-    "discogs_id": 9680726,
-    "title": "Fela Soul",
-    "artist": "Amerigo Gazaway",
-    "year": 2015,
-    "cover_image": "https://i.discogs.com/PV1wEO-RcyY_MI3-8ovTjM8Cu5f4a_vHlVgVAg2Jodw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODA3/MjYtMTU4NTU3NTky/OC01NjMwLnBuZw.jpeg",
-    "thumb": "https://i.discogs.com/5CzQpSvJuBVd-gHdOntzRgiap9FPDvzGWAjy92Yireg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODA3/MjYtMTU4NTU3NTky/OC01NjMwLnBuZw.jpeg",
+    "id": 807701,
+    "discogs_id": 807701,
+    "title": "Mother Tongue",
+    "artist": "Mother Tongue (2)",
+    "year": 1994,
+    "cover_image": "https://i.discogs.com/CG9XhubF7ryXYiKGcgYvrI8uGMDst8KLk7ioriB0MW0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcw/MS0xMTY3Nzg1NDkz/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/jND28vglVLKaKOnXiqkWoQaOkNjutZojRcIHsUBUKBg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcw/MS0xMTY3Nzg1NDkz/LmpwZWc.jpeg",
     "genres": [
-      "Hip Hop",
-      "Jazz"
+      "Rock"
     ],
     "styles": [
-      "Jazzy Hip-Hop",
-      "Afrobeat"
+      "Alternative Rock"
     ],
-    "label": "Soul Mates Records",
-    "discogs_url": "https://www.discogs.com/release/9680726"
+    "label": "Sony 550 Music",
+    "discogs_url": "https://www.discogs.com/release/807701"
   }
 }
