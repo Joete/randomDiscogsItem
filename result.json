@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-16T07:35:34.503058+00:00",
+  "generated_at": "2026-12-16T15:11:47.375112+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1222645,
-    "discogs_id": 1222645,
-    "title": "A Ghost Is Born",
-    "artist": "Wilco",
-    "year": 0,
-    "cover_image": "https://i.discogs.com/JmzhhqceNwmae4AJRmh4GPEcCG7m8j1Yeagt8Te920U/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/NDUtMTM0NjQ4Nzg3/NS03MTMwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/k1wvoQ4JiZDzBzi1jDXvcwpTpqMdV-xcPQcD02wpB-A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/NDUtMTM0NjQ4Nzg3/NS03MTMwLmpwZWc.jpeg",
+    "id": 9680726,
+    "discogs_id": 9680726,
+    "title": "Fela Soul",
+    "artist": "Amerigo Gazaway",
+    "year": 2015,
+    "cover_image": "https://i.discogs.com/PV1wEO-RcyY_MI3-8ovTjM8Cu5f4a_vHlVgVAg2Jodw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODA3/MjYtMTU4NTU3NTky/OC01NjMwLnBuZw.jpeg",
+    "thumb": "https://i.discogs.com/5CzQpSvJuBVd-gHdOntzRgiap9FPDvzGWAjy92Yireg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODA3/MjYtMTU4NTU3NTky/OC01NjMwLnBuZw.jpeg",
     "genres": [
-      "Rock"
+      "Hip Hop",
+      "Jazz"
     ],
     "styles": [
-      "Alternative Rock",
-      "Country Rock"
+      "Jazzy Hip-Hop",
+      "Afrobeat"
     ],
-    "label": "Nonesuch",
-    "discogs_url": "https://www.discogs.com/release/1222645"
+    "label": "Soul Mates Records",
+    "discogs_url": "https://www.discogs.com/release/9680726"
   }
 }
