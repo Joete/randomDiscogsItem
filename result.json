@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-15T12:23:16.048376+00:00",
+  "generated_at": "2026-12-16T00:06:59.979595+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3930915,
-    "discogs_id": 3930915,
-    "title": "Alles Klar Auf Der Andrea Doria",
-    "artist": "Udo Lindenberg Und Das Panikorchester",
-    "year": 0,
-    "cover_image": "https://i.discogs.com/sUqtIDn0KHpFscMBlncVC-GomJ_i5bgcqX7SnhDsfPM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzA5/MTUtMTM0OTYyODEy/NC03NTU4LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/v0q91AoE2r2LqfWjfmRxoATmq56karLcJtIToyXft24/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzA5/MTUtMTM0OTYyODEy/NC03NTU4LmpwZWc.jpeg",
+    "id": 378611,
+    "discogs_id": 378611,
+    "title": "Rearviewmirror (Greatest Hits 1991-2003)",
+    "artist": "Pearl Jam",
+    "year": 2004,
+    "cover_image": "https://i.discogs.com/_KlFmOP0-5_8Tz6qjG6CSNxcYnkumDjwUnjHZPPwDJo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODYx/MS0xNzA2Nzc1NDcz/LTc5MjQuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/mGtnjSWPMswIPgRE1sUbjp0pS-I72iIiRH2uKcJdVdU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODYx/MS0xNzA2Nzc1NDcz/LTc5MjQuanBlZw.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Classic Rock"
+      "Alternative Rock",
+      "Grunge"
     ],
-    "label": "TELDEC",
-    "discogs_url": "https://www.discogs.com/release/3930915"
+    "label": "Epic",
+    "discogs_url": "https://www.discogs.com/release/378611"
   }
 }
