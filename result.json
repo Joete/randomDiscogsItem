@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-16T19:44:26.088192+00:00",
+  "generated_at": "2026-12-16T22:51:04.199517+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 807701,
-    "discogs_id": 807701,
-    "title": "Mother Tongue",
-    "artist": "Mother Tongue (2)",
-    "year": 1994,
-    "cover_image": "https://i.discogs.com/CG9XhubF7ryXYiKGcgYvrI8uGMDst8KLk7ioriB0MW0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcw/MS0xMTY3Nzg1NDkz/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/jND28vglVLKaKOnXiqkWoQaOkNjutZojRcIHsUBUKBg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcw/MS0xMTY3Nzg1NDkz/LmpwZWc.jpeg",
+    "id": 7107645,
+    "discogs_id": 7107645,
+    "title": "The Unspeakable Chilly Gonzales",
+    "artist": "Chilly Gonzales",
+    "year": 2015,
+    "cover_image": "https://i.discogs.com/EyGf7R_9dP158EtlLSWYbudrLDH3IrZgT0OBgU4uROQ/rs:fit/g:sm/q:90/h:306/w:304/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDc2/NDUtMTQzMzg5MjAx/OS04ODgyLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/c640mtL3HT71Ah7N6WPZ4GK8MdqO-gd0Qp6clPT9QT0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDc2/NDUtMTQzMzg5MjAx/OS04ODgyLmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Electronic",
+      "Hip Hop",
+      "Jazz"
     ],
     "styles": [
-      "Alternative Rock"
+      "Jazzy Hip-Hop"
     ],
-    "label": "Sony 550 Music",
-    "discogs_url": "https://www.discogs.com/release/807701"
+    "label": "Gentle Threat",
+    "discogs_url": "https://www.discogs.com/release/7107645"
   }
 }
