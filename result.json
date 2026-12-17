@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-17T10:51:04.139945+00:00",
+  "generated_at": "2026-12-17T16:10:32.686913+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 890302,
-    "discogs_id": 890302,
-    "title": "I Am One",
-    "artist": "The Smashing Pumpkins",
-    "year": 1992,
-    "cover_image": "https://i.discogs.com/F19MSQIT6WA03clt1jP83bIaOpYBRjBLUcBO8LOlFn8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDMw/Mi0xNjI3NTY4NDY3/LTI2MjMuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/2Es8U7npEOTIuSNVqz1j6G9r9NTT0XyVNdX0eBppavc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDMw/Mi0xNjI3NTY4NDY3/LTI2MjMuanBlZw.jpeg",
+    "id": 1067411,
+    "discogs_id": 1067411,
+    "title": "Book Of Bad Breaks",
+    "artist": "Thee More Shallows",
+    "year": 2007,
+    "cover_image": "https://i.discogs.com/_yHI_tzb6tLZ17nzfc0exVqHXu_u7bsLM_EIFtv3Ru4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc0/MTEtMTE5MDk4MjYw/OC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/SNyEYSHnj6ZFPT7xucbjpt1DF78KNqldBQwXjzyt1Fk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc0/MTEtMTE5MDk4MjYw/OC5qcGVn.jpeg",
     "genres": [
-      "Rock"
+      "Electronic",
+      "Rock",
+      "Pop"
     ],
     "styles": [
-      "Alternative Rock",
       "Indie Rock"
     ],
-    "label": "Hut Recordings",
-    "discogs_url": "https://www.discogs.com/release/890302"
+    "label": "Anticon",
+    "discogs_url": "https://www.discogs.com/release/1067411"
   }
 }
