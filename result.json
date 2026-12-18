@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-17T20:13:04.898463+00:00",
+  "generated_at": "2026-12-18T10:24:50.873255+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 7579375,
-    "discogs_id": 7579375,
-    "title": "Live At The Regal",
-    "artist": "B.B. King",
+    "id": 7951429,
+    "discogs_id": 7951429,
+    "title": "Kodiak Deathbeds",
+    "artist": "Kodiak Deathbeds",
     "year": 2015,
-    "cover_image": "https://i.discogs.com/tpUEp4huNlju3cHZwmUIY5RLNutE_0nE6o7OQPC3ZC4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzkz/NzUtMTQ0NjQzMjM5/Mi03MDc2LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/iDd_JgdmWUIu-yvtblgqzGsC8DpfgfiO10ODN-Z6UqI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzkz/NzUtMTQ0NjQzMjM5/Mi03MDc2LmpwZWc.jpeg",
+    "cover_image": "https://i.discogs.com/rv7Py_SP6byt3wYgS7abne6iv24EsM1DOc9ynFmTdiI/rs:fit/g:sm/q:90/h:380/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE0/MjktMTQ1MjI5MzI3/MC00NjU2LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/CEGeTtAHvN7OKG9EwYH_Syc_-zJZER8NCwAWiBRgSs0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE0/MjktMTQ1MjI5MzI3/MC00NjU2LmpwZWc.jpeg",
     "genres": [
-      "Blues"
+      "Folk, World, & Country"
     ],
     "styles": [
-      "Chicago Blues",
-      "Electric Blues"
+      "Folk"
     ],
-    "label": "Geffen Records",
-    "discogs_url": "https://www.discogs.com/release/7579375"
+    "label": "Affairs Of The Heart",
+    "discogs_url": "https://www.discogs.com/release/7951429"
   }
 }
