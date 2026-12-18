@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-18T10:24:50.873255+00:00",
+  "generated_at": "2026-12-18T16:00:02.972432+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 7951429,
-    "discogs_id": 7951429,
-    "title": "Kodiak Deathbeds",
-    "artist": "Kodiak Deathbeds",
-    "year": 2015,
-    "cover_image": "https://i.discogs.com/rv7Py_SP6byt3wYgS7abne6iv24EsM1DOc9ynFmTdiI/rs:fit/g:sm/q:90/h:380/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE0/MjktMTQ1MjI5MzI3/MC00NjU2LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/CEGeTtAHvN7OKG9EwYH_Syc_-zJZER8NCwAWiBRgSs0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE0/MjktMTQ1MjI5MzI3/MC00NjU2LmpwZWc.jpeg",
+    "id": 13281539,
+    "discogs_id": 13281539,
+    "title": "Tom Tom Club",
+    "artist": "Tom Tom Club",
+    "year": 2019,
+    "cover_image": "https://i.discogs.com/o5eBL-IMoaNCKVvLMpgmZ-v91exy1JWI7H3EIeuPzig/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjgx/NTM5LTE1NTIwMTUw/NzktMzU4Ny5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/uLnSYvfe95mCdpvVL4zuzl9gRjPqVGw4dynfNfYrk_A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjgx/NTM5LTE1NTIwMTUw/NzktMzU4Ny5qcGVn.jpeg",
     "genres": [
-      "Folk, World, & Country"
+      "Electronic"
     ],
     "styles": [
-      "Folk"
+      "Dub",
+      "Synth-pop",
+      "Disco"
     ],
-    "label": "Affairs Of The Heart",
-    "discogs_url": "https://www.discogs.com/release/7951429"
+    "label": "Sire",
+    "discogs_url": "https://www.discogs.com/release/13281539"
   }
 }
