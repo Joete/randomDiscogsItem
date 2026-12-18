@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-18T16:00:02.972432+00:00",
+  "generated_at": "2026-12-18T20:15:42.370484+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 13281539,
-    "discogs_id": 13281539,
-    "title": "Tom Tom Club",
-    "artist": "Tom Tom Club",
-    "year": 2019,
-    "cover_image": "https://i.discogs.com/o5eBL-IMoaNCKVvLMpgmZ-v91exy1JWI7H3EIeuPzig/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjgx/NTM5LTE1NTIwMTUw/NzktMzU4Ny5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/uLnSYvfe95mCdpvVL4zuzl9gRjPqVGw4dynfNfYrk_A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjgx/NTM5LTE1NTIwMTUw/NzktMzU4Ny5qcGVn.jpeg",
+    "id": 3181151,
+    "discogs_id": 3181151,
+    "title": "Fight For Your Cause",
+    "artist": "Pearl Jam",
+    "year": 1994,
+    "cover_image": "https://i.discogs.com/V6SjvyAnkuJa7pXQYoT2JVf5rTsq56iitKH3tcUyw20/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODEx/NTEtMTQzODQ2NjU2/Ny02MzQ3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/BSA8xWdSHokyBOnaSJfP5ytgLHH97Ouf-65lkd0Dm2g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODEx/NTEtMTQzODQ2NjU2/Ny02MzQ3LmpwZWc.jpeg",
     "genres": [
-      "Electronic"
+      "Rock"
     ],
     "styles": [
-      "Dub",
-      "Synth-pop",
-      "Disco"
+      "Grunge"
     ],
-    "label": "Sire",
-    "discogs_url": "https://www.discogs.com/release/13281539"
+    "label": "Octopus",
+    "discogs_url": "https://www.discogs.com/release/3181151"
   }
 }
