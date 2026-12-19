@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-19T15:16:25.036046+00:00",
+  "generated_at": "2026-12-19T19:28:11.513831+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2764753,
-    "discogs_id": 2764753,
-    "title": "An Introduction To...",
-    "artist": "Elliott Smith",
-    "year": 2010,
-    "cover_image": "https://i.discogs.com/bp-YSOAstiTBRXNmsG-7j8h6SmSph41w-PBZ8Gn277c/rs:fit/g:sm/q:90/h:540/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjQ3/NTMtMTMwMDAxNjcw/NC5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/ni_ep9VCGGl78EDxEd8WbyB4zUJI8TedL0mEGqN0hKU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjQ3/NTMtMTMwMDAxNjcw/NC5qcGVn.jpeg",
+    "id": 595342,
+    "discogs_id": 595342,
+    "title": "Fables Of The Reconstruction",
+    "artist": "R.E.M.",
+    "year": 0,
+    "cover_image": "https://i.discogs.com/BpfN1p-eUdGXRPkU5g1PUz2OXPcSlMvkHC6AE8cSnJU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM0/Mi0xMjk3NTIzNzg3/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Ydx7WkqzE9y4dTv9gljmh11nCQvEjjJ0SY3wFTzhhSM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM0/Mi0xMjk3NTIzNzg3/LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Rock",
+      "Pop"
     ],
     "styles": [
       "Alternative Rock",
-      "Indie Rock"
+      "Indie Pop"
     ],
-    "label": "Domino",
-    "discogs_url": "https://www.discogs.com/release/2764753"
+    "label": "I.R.S. Records",
+    "discogs_url": "https://www.discogs.com/release/595342"
   }
 }
