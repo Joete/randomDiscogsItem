@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-19T09:55:15.132522+00:00",
+  "generated_at": "2026-12-19T15:16:25.036046+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 4427075,
-    "discogs_id": 4427075,
-    "title": "Die Fünften (5. Sinfonie C-moll Und Klavierkonzert Es-dur)",
-    "artist": "Ludwig van Beethoven",
-    "year": 1979,
-    "cover_image": "https://i.discogs.com/3ZVQ0cHukeG2FYvX9BgQ8UkC2QhvNsKnshSQoTL5-aM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Mjcw/NzUtMTM2NDU5ODYy/NC0zOTQwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/3SC8H898E-VvbsUc0rmMBgF9QXoIfWdKVIajA2MqQOg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Mjcw/NzUtMTM2NDU5ODYy/NC0zOTQwLmpwZWc.jpeg",
+    "id": 2764753,
+    "discogs_id": 2764753,
+    "title": "An Introduction To...",
+    "artist": "Elliott Smith",
+    "year": 2010,
+    "cover_image": "https://i.discogs.com/bp-YSOAstiTBRXNmsG-7j8h6SmSph41w-PBZ8Gn277c/rs:fit/g:sm/q:90/h:540/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjQ3/NTMtMTMwMDAxNjcw/NC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/ni_ep9VCGGl78EDxEd8WbyB4zUJI8TedL0mEGqN0hKU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjQ3/NTMtMTMwMDAxNjcw/NC5qcGVn.jpeg",
     "genres": [
-      "Classical"
+      "Rock"
     ],
     "styles": [
-      "Classical",
-      "Romantic"
+      "Alternative Rock",
+      "Indie Rock"
     ],
-    "label": "Philips",
-    "discogs_url": "https://www.discogs.com/release/4427075"
+    "label": "Domino",
+    "discogs_url": "https://www.discogs.com/release/2764753"
   }
 }
