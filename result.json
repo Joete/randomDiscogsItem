@@ -1,27 +1,23 @@
 {
-  "generated_at": "2026-12-20T15:29:20.625512+00:00",
+  "generated_at": "2026-12-20T19:43:44.087379+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 7031086,
-    "discogs_id": 7031086,
-    "title": "Demon Days",
-    "artist": "Gorillaz",
-    "year": 2015,
-    "cover_image": "https://i.discogs.com/ruVdvE_zPfzsVJqWsveFZuT8LGyveCHjhf76qstrnZ8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzEw/ODYtMTQ1NjgxMjg4/Ni05Mzc4LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/i5Y98lfnODelKCbpaz2E4xkjqihT5crvinqrunqzO_c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzEw/ODYtMTQ1NjgxMjg4/Ni05Mzc4LmpwZWc.jpeg",
+    "id": 1704970,
+    "discogs_id": 1704970,
+    "title": "Get Yer Ya-Ya's Out! (The Rolling Stones In Concert)",
+    "artist": "The Rolling Stones",
+    "year": 1974,
+    "cover_image": "https://i.discogs.com/Nc4JLMWQ9dvzYUGeKGAIvKfgeBjoqteIF0v6UjjxBCk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDQ5/NzAtMTI3NDUzMzkx/OS5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/NKdwYoLL0z0H8p_Rf9rK508QG7g4KZRsEc-TgXAwwUE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDQ5/NzAtMTI3NDUzMzkx/OS5qcGVn.jpeg",
     "genres": [
-      "Electronic",
-      "Hip Hop",
       "Rock"
     ],
     "styles": [
-      "Leftfield",
-      "Trip Hop",
-      "Lo-Fi",
-      "Pop Rap",
-      "Downtempo"
+      "Rock & Roll",
+      "Blues Rock",
+      "Pop Rock"
     ],
-    "label": "Parlophone (2)",
-    "discogs_url": "https://www.discogs.com/release/7031086"
+    "label": "Decca",
+    "discogs_url": "https://www.discogs.com/release/1704970"
   }
 }
