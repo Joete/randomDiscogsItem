@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-19T19:28:11.513831+00:00",
+  "generated_at": "2026-12-20T09:58:37.764507+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 595342,
-    "discogs_id": 595342,
-    "title": "Fables Of The Reconstruction",
-    "artist": "R.E.M.",
-    "year": 0,
-    "cover_image": "https://i.discogs.com/BpfN1p-eUdGXRPkU5g1PUz2OXPcSlMvkHC6AE8cSnJU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM0/Mi0xMjk3NTIzNzg3/LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/Ydx7WkqzE9y4dTv9gljmh11nCQvEjjJ0SY3wFTzhhSM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM0/Mi0xMjk3NTIzNzg3/LmpwZWc.jpeg",
+    "id": 572308,
+    "discogs_id": 572308,
+    "title": "3 Feet High And Rising",
+    "artist": "De La Soul",
+    "year": 1989,
+    "cover_image": "https://i.discogs.com/eaBhMWnoKP-uWc80KU-BlGgMCwdYS2TqHZmQdHy939E/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjMw/OC0xNjEyMjY3MjMx/LTg4NzUuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/eum___IGB6_BBm806SqRQtZV_nDv0c-zagKQFJO_sP0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjMw/OC0xNjEyMjY3MjMx/LTg4NzUuanBlZw.jpeg",
     "genres": [
-      "Rock",
-      "Pop"
+      "Hip Hop"
     ],
     "styles": [
-      "Alternative Rock",
-      "Indie Pop"
+      "Conscious"
     ],
-    "label": "I.R.S. Records",
-    "discogs_url": "https://www.discogs.com/release/595342"
+    "label": "BCM Records",
+    "discogs_url": "https://www.discogs.com/release/572308"
   }
 }
