@@ -1,21 +1,27 @@
 {
-  "generated_at": "2026-12-20T09:58:37.764507+00:00",
+  "generated_at": "2026-12-20T15:29:20.625512+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 572308,
-    "discogs_id": 572308,
-    "title": "3 Feet High And Rising",
-    "artist": "De La Soul",
-    "year": 1989,
-    "cover_image": "https://i.discogs.com/eaBhMWnoKP-uWc80KU-BlGgMCwdYS2TqHZmQdHy939E/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjMw/OC0xNjEyMjY3MjMx/LTg4NzUuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/eum___IGB6_BBm806SqRQtZV_nDv0c-zagKQFJO_sP0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjMw/OC0xNjEyMjY3MjMx/LTg4NzUuanBlZw.jpeg",
+    "id": 7031086,
+    "discogs_id": 7031086,
+    "title": "Demon Days",
+    "artist": "Gorillaz",
+    "year": 2015,
+    "cover_image": "https://i.discogs.com/ruVdvE_zPfzsVJqWsveFZuT8LGyveCHjhf76qstrnZ8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzEw/ODYtMTQ1NjgxMjg4/Ni05Mzc4LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/i5Y98lfnODelKCbpaz2E4xkjqihT5crvinqrunqzO_c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzEw/ODYtMTQ1NjgxMjg4/Ni05Mzc4LmpwZWc.jpeg",
     "genres": [
-      "Hip Hop"
+      "Electronic",
+      "Hip Hop",
+      "Rock"
     ],
     "styles": [
-      "Conscious"
+      "Leftfield",
+      "Trip Hop",
+      "Lo-Fi",
+      "Pop Rap",
+      "Downtempo"
     ],
-    "label": "BCM Records",
-    "discogs_url": "https://www.discogs.com/release/572308"
+    "label": "Parlophone (2)",
+    "discogs_url": "https://www.discogs.com/release/7031086"
   }
 }
