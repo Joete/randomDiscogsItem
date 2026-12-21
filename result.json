@@ -1,23 +1,27 @@
 {
-  "generated_at": "2026-12-20T19:43:44.087379+00:00",
+  "generated_at": "2026-12-21T11:37:45.658819+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1704970,
-    "discogs_id": 1704970,
-    "title": "Get Yer Ya-Ya's Out! (The Rolling Stones In Concert)",
-    "artist": "The Rolling Stones",
-    "year": 1974,
-    "cover_image": "https://i.discogs.com/Nc4JLMWQ9dvzYUGeKGAIvKfgeBjoqteIF0v6UjjxBCk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDQ5/NzAtMTI3NDUzMzkx/OS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/NKdwYoLL0z0H8p_Rf9rK508QG7g4KZRsEc-TgXAwwUE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDQ5/NzAtMTI3NDUzMzkx/OS5qcGVn.jpeg",
+    "id": 20760094,
+    "discogs_id": 20760094,
+    "title": "I Will Always Love You: The Best Of Whitney Houston",
+    "artist": "Whitney Houston",
+    "year": 2021,
+    "cover_image": "https://i.discogs.com/xYd6ZBMOxLxMXj5nlNhX2m0wO2SkJyBqkk6hpQkw8Y0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzYw/MDk0LTE2MzU0MjY0/MzQtOTE3My5wbmc.jpeg",
+    "thumb": "https://i.discogs.com/1ZDNGDC7G11HLSK6BGhZeESqdr6Zx_YHxfFz18cku_o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzYw/MDk0LTE2MzU0MjY0/MzQtOTE3My5wbmc.jpeg",
     "genres": [
-      "Rock"
+      "Electronic",
+      "Hip Hop",
+      "Funk / Soul",
+      "Pop"
     ],
     "styles": [
-      "Rock & Roll",
-      "Blues Rock",
-      "Pop Rock"
+      "Ballad",
+      "Soul",
+      "Contemporary R&B",
+      "Synth-pop"
     ],
-    "label": "Decca",
-    "discogs_url": "https://www.discogs.com/release/1704970"
+    "label": "Arista",
+    "discogs_url": "https://www.discogs.com/release/20760094"
   }
 }
