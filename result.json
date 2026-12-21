@@ -1,22 +1,26 @@
 {
-  "generated_at": "2026-12-21T19:37:33.994983+00:00",
+  "generated_at": "2026-12-21T22:48:10.600036+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 8388642,
-    "discogs_id": 8388642,
-    "title": "B-Sides & Rarities",
-    "artist": "Deftones",
-    "year": 2016,
-    "cover_image": "https://i.discogs.com/mTZ4iu08lAnrDWEoSu1X1JN9l433KJSbSl9AoVOBmck/rs:fit/g:sm/q:90/h:503/w:505/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODg2/NDItMTQ2MDc0NDg3/MS05NDgwLnBuZw.jpeg",
-    "thumb": "https://i.discogs.com/C6tK1IpTZqH4Bz50X7qbd_ABRtSoujkVuA9zhuWndLs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODg2/NDItMTQ2MDc0NDg3/MS05NDgwLnBuZw.jpeg",
+    "id": 38640879,
+    "discogs_id": 38640879,
+    "title": "Drink The Sea III",
+    "artist": "Drink The Sea",
+    "year": 2026,
+    "cover_image": "https://i.discogs.com/m0rqfG9yyLTb2U_qm6x7D1LuN7nVRUqTs8LdAHpaVvc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjQw/ODc5LTE3OTEzNjg1/NTctMjA2OC5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/cFvfd4tklX68HMsvhYKcrwGNsb27iIUBHMvgS7sfPds/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjQw/ODc5LTE3OTEzNjg1/NTctMjA2OC5qcGVn.jpeg",
     "genres": [
-      "Rock"
+      "Rock",
+      "Folk, World, & Country"
     ],
     "styles": [
-      "Nu Metal",
-      "Heavy Metal"
+      "Art Rock",
+      "Acoustic",
+      "Experimental",
+      "Psychedelic Rock",
+      "Gamelan"
     ],
-    "label": "Reprise Records",
-    "discogs_url": "https://www.discogs.com/release/8388642"
+    "label": "Sunyata Records",
+    "discogs_url": "https://www.discogs.com/release/38640879"
   }
 }
