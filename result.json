@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-21T11:37:45.658819+00:00",
+  "generated_at": "2026-12-21T19:37:33.994983+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 20760094,
-    "discogs_id": 20760094,
-    "title": "I Will Always Love You: The Best Of Whitney Houston",
-    "artist": "Whitney Houston",
-    "year": 2021,
-    "cover_image": "https://i.discogs.com/xYd6ZBMOxLxMXj5nlNhX2m0wO2SkJyBqkk6hpQkw8Y0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzYw/MDk0LTE2MzU0MjY0/MzQtOTE3My5wbmc.jpeg",
-    "thumb": "https://i.discogs.com/1ZDNGDC7G11HLSK6BGhZeESqdr6Zx_YHxfFz18cku_o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzYw/MDk0LTE2MzU0MjY0/MzQtOTE3My5wbmc.jpeg",
+    "id": 8388642,
+    "discogs_id": 8388642,
+    "title": "B-Sides & Rarities",
+    "artist": "Deftones",
+    "year": 2016,
+    "cover_image": "https://i.discogs.com/mTZ4iu08lAnrDWEoSu1X1JN9l433KJSbSl9AoVOBmck/rs:fit/g:sm/q:90/h:503/w:505/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODg2/NDItMTQ2MDc0NDg3/MS05NDgwLnBuZw.jpeg",
+    "thumb": "https://i.discogs.com/C6tK1IpTZqH4Bz50X7qbd_ABRtSoujkVuA9zhuWndLs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODg2/NDItMTQ2MDc0NDg3/MS05NDgwLnBuZw.jpeg",
     "genres": [
-      "Electronic",
-      "Hip Hop",
-      "Funk / Soul",
-      "Pop"
+      "Rock"
     ],
     "styles": [
-      "Ballad",
-      "Soul",
-      "Contemporary R&B",
-      "Synth-pop"
+      "Nu Metal",
+      "Heavy Metal"
     ],
-    "label": "Arista",
-    "discogs_url": "https://www.discogs.com/release/20760094"
+    "label": "Reprise Records",
+    "discogs_url": "https://www.discogs.com/release/8388642"
   }
 }
