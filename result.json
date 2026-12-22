@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-22T17:19:37.560234+00:00",
+  "generated_at": "2026-12-22T21:12:31.150012+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 13474431,
-    "discogs_id": 13474431,
-    "title": "His Majesty's Pop Life – The Purple Mix Club –",
-    "artist": "Prince",
-    "year": 2019,
-    "cover_image": "https://i.discogs.com/ov81ZgyETKSP5YcH6hu0QtD8qxk3Lmz3xa_IC6GPExg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDc0/NDMxLTE1NTU5MTg2/MzgtMjA3NS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/KkRCyKm5rcanGcOUAe9PMh1YLLPqKZ-HthrgbWpSJgI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDc0/NDMxLTE1NTU5MTg2/MzgtMjA3NS5qcGVn.jpeg",
+    "id": 8255546,
+    "discogs_id": 8255546,
+    "title": "Changes",
+    "artist": "Charles Bradley",
+    "year": 2016,
+    "cover_image": "https://i.discogs.com/BbHK3fbsYxtiUEFbkmbmzBe_oGgmn5eTY47kf4doA98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTU1/NDYtMTQ1ODA1NzQw/MS02NzMyLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Xurr_Sk02rB68D-EF0MlMXdVyBZulc7OmI-0QKsCTAI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTU1/NDYtMTQ1ODA1NzQw/MS02NzMyLmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Funk / Soul",
-      "Pop"
+      "Funk / Soul"
     ],
     "styles": [
-      "Minneapolis Sound",
-      "Funk",
-      "Pop Rock"
+      "Soul"
     ],
-    "label": "NPG Records",
-    "discogs_url": "https://www.discogs.com/release/13474431"
+    "label": "Dunham",
+    "discogs_url": "https://www.discogs.com/release/8255546"
   }
 }
