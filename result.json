@@ -1,26 +1,21 @@
 {
-  "generated_at": "2026-12-21T22:48:10.600036+00:00",
+  "generated_at": "2026-12-22T11:11:42.664546+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 38640879,
-    "discogs_id": 38640879,
-    "title": "Drink The Sea III",
-    "artist": "Drink The Sea",
-    "year": 2026,
-    "cover_image": "https://i.discogs.com/m0rqfG9yyLTb2U_qm6x7D1LuN7nVRUqTs8LdAHpaVvc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjQw/ODc5LTE3OTEzNjg1/NTctMjA2OC5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/cFvfd4tklX68HMsvhYKcrwGNsb27iIUBHMvgS7sfPds/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjQw/ODc5LTE3OTEzNjg1/NTctMjA2OC5qcGVn.jpeg",
+    "id": 483539,
+    "discogs_id": 483539,
+    "title": "Don't Let Me Be Misunderstood + Esmeralda Suite b/w You're My Everything",
+    "artist": "Santa Esmeralda, Leroy Gomez",
+    "year": 1977,
+    "cover_image": "https://i.discogs.com/jcI-PisLTAd5n3knte1jIdwtZVw-tHEyM3JP3Bfib-0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzUz/OS0xNTA4MTM5NDk0/LTExMTQuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/97OQO39eKhdrf4dgDU0dXWJzH4RiLYJf6PZNLa6gU5Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzUz/OS0xNTA4MTM5NDk0/LTExMTQuanBlZw.jpeg",
     "genres": [
-      "Rock",
-      "Folk, World, & Country"
+      "Funk / Soul"
     ],
     "styles": [
-      "Art Rock",
-      "Acoustic",
-      "Experimental",
-      "Psychedelic Rock",
-      "Gamelan"
+      "Disco"
     ],
-    "label": "Sunyata Records",
-    "discogs_url": "https://www.discogs.com/release/38640879"
+    "label": "Philips",
+    "discogs_url": "https://www.discogs.com/release/483539"
   }
 }
