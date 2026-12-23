@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-23T11:16:22.634523+00:00",
+  "generated_at": "2026-12-23T16:57:37.034849+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 714344,
-    "discogs_id": 714344,
-    "title": "The Final Countdown",
-    "artist": "Europe (2)",
-    "year": 1986,
-    "cover_image": "https://i.discogs.com/MT_T9Cs7iaf4g1hU5OdmSsuJcozbTVF7yW2Evu9hMz4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNDM0/NC0xNzUzNjE1ODky/LTkwNTYuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/YFOtaQOv4eqYcGv6TIkYjeFWJBx-VkxybDRWAoz4u8w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNDM0/NC0xNzUzNjE1ODky/LTkwNTYuanBlZw.jpeg",
+    "id": 7062317,
+    "discogs_id": 7062317,
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "year": 1984,
+    "cover_image": "https://i.discogs.com/Z_6Eybp4yBUTlwOsKDLT6huM4g9oGA92QiUKX7Ghje0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjIz/MTctMTQ2MDI4NjA3/OS01MDAxLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/XHEW9pd0cWQk0Iyv5AswtrEktjpR5GVToJ5agRBuJOs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjIz/MTctMTQ2MDI4NjA3/OS01MDAxLmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Electronic"
     ],
     "styles": [
-      "Pop Rock",
-      "Hard Rock"
+      "Synth-pop"
     ],
-    "label": "Epic",
-    "discogs_url": "https://www.discogs.com/release/714344"
+    "label": "WEA",
+    "discogs_url": "https://www.discogs.com/release/7062317"
   }
 }
