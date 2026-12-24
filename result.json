@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-24T16:56:55.743913+00:00",
+  "generated_at": "2026-12-24T20:58:18.240076+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3748571,
-    "discogs_id": 3748571,
-    "title": "Bill Withers Live At Carnegie Hall",
-    "artist": "Bill Withers",
-    "year": 2012,
-    "cover_image": "https://i.discogs.com/hqb5OHzFY-6OUTdeHsbZ50IAV1xTokr7qZUZS-C2qAY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDg1/NzEtMTM5NjU1NzI3/My00MTI0LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/HQWKy-4-KqjiPyq-FinT2LPTKlBq7GAG1aHqpRyuKFM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDg1/NzEtMTM5NjU1NzI3/My00MTI0LmpwZWc.jpeg",
+    "id": 367882,
+    "discogs_id": 367882,
+    "title": "Blood Sugar Sex Magik",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1991,
+    "cover_image": "https://i.discogs.com/gpTtp4SE3HBlfBP1Fv61IzQhIslfDpVfzJx97RskUrQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/Mi0xMTkzNTU5OTk2/LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/GsP8Kj5DVElvEqorJqwr3k51Tbjsf83ZHqiuJOnkkuk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/Mi0xMTkzNTU5OTk2/LmpwZWc.jpeg",
     "genres": [
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Soul",
-      "Funk"
+      "Alternative Rock",
+      "Funk Metal"
     ],
-    "label": "Music On Vinyl",
-    "discogs_url": "https://www.discogs.com/release/3748571"
+    "label": "Warner Bros. Records",
+    "discogs_url": "https://www.discogs.com/release/367882"
   }
 }
