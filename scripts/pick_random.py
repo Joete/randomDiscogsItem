@@ -113,8 +113,6 @@ def main() -> None:
         "generated_at":   datetime.now(timezone.utc).isoformat(),
         "total_in_collection": len(releases),
         "result": info,
-        # Ganze Sammlung für das iPhone-Widget "Zuletzt gehört": "Discogs-ID<Tab>Interpret<Tab>Titel"
-        "albums": sorted({f"{r['discogs_id']}\t{r['artist']}\t{r['title']}" for r in map(extract_info, releases)}),
     }
 
     with RESULT_FILE.open("w", encoding="utf-8") as f:
