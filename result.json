@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-24T12:02:05.737652+00:00",
+  "generated_at": "2026-12-24T16:56:55.743913+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 5025966,
-    "discogs_id": 5025966,
-    "title": "The Crow (Music From The Original Motion Picture)",
-    "artist": "Various",
-    "year": 1994,
-    "cover_image": "https://i.discogs.com/VtarxInAvfmBb6Zb0zJxjwUy3WjgPGixjzS6KJUm-Kk/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMjU5/NjYtMTM5MzYwNzYy/Ni01MTA1LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/2odFw-tcVSQQsBNhuYzZFBr0zd4tQlQVyz9hh4U8wk8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMjU5/NjYtMTM5MzYwNzYy/Ni01MTA1LmpwZWc.jpeg",
+    "id": 3748571,
+    "discogs_id": 3748571,
+    "title": "Bill Withers Live At Carnegie Hall",
+    "artist": "Bill Withers",
+    "year": 2012,
+    "cover_image": "https://i.discogs.com/hqb5OHzFY-6OUTdeHsbZ50IAV1xTokr7qZUZS-C2qAY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDg1/NzEtMTM5NjU1NzI3/My00MTI0LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/HQWKy-4-KqjiPyq-FinT2LPTKlBq7GAG1aHqpRyuKFM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDg1/NzEtMTM5NjU1NzI3/My00MTI0LmpwZWc.jpeg",
     "genres": [
-      "Electronic",
-      "Rock",
-      "Stage & Screen"
+      "Funk / Soul"
     ],
     "styles": [
-      "Alternative Rock",
-      "Soundtrack",
-      "Industrial",
-      "Goth Rock",
-      "Heavy Metal"
+      "Soul",
+      "Funk"
     ],
-    "label": "Atlantic",
-    "discogs_url": "https://www.discogs.com/release/5025966"
+    "label": "Music On Vinyl",
+    "discogs_url": "https://www.discogs.com/release/3748571"
   }
 }
