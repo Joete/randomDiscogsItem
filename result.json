@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-25T11:24:23.582572+00:00",
+  "generated_at": "2026-12-25T16:57:20.363345+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 11890912,
-    "discogs_id": 11890912,
-    "title": "Nellie The Elephant",
-    "artist": "Toy Dolls",
-    "year": 2018,
-    "cover_image": "https://i.discogs.com/E_B1MV2bzpxlvzD_eZeZtDJ7xwB4a1q4jMqYUCFJUnw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkw/OTEyLTE1MjQyMzgy/ODAtOTQ5MS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/3tYooAIQOaoPPBvmzU2ff0H_Ua27n6sV941HHY8C6gQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkw/OTEyLTE1MjQyMzgy/ODAtOTQ5MS5qcGVn.jpeg",
+    "id": 3659046,
+    "discogs_id": 3659046,
+    "title": "Following Sea",
+    "artist": "dEUS",
+    "year": 2012,
+    "cover_image": "https://i.discogs.com/Ibb5UsNH6OA9wWJeEmA8nQARmC-GqvFEE03TqrluQMg/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTkw/NDYtMTM0MDI3MTI0/Mi02NzY0LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Gh5IRwwlg-ku0M2H8QGeRjjxShLMWo_sGnsNsSHCKQo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTkw/NDYtMTM0MDI3MTI0/Mi02NzY0LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Punk",
-      "Pop Punk"
+      "Alternative Rock",
+      "Indie Rock"
     ],
-    "label": "Music On Vinyl",
-    "discogs_url": "https://www.discogs.com/release/11890912"
+    "label": "Play It Again Sam",
+    "discogs_url": "https://www.discogs.com/release/3659046"
   }
 }
