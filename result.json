@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T21:01:37.633369+00:00",
+  "generated_at": "2026-12-26T10:52:05.618282+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 9359985,
-    "discogs_id": 9359985,
-    "title": "Animals",
-    "artist": "Pink Floyd",
-    "year": 2016,
-    "cover_image": "https://i.discogs.com/LEuCnJy8dO6VIP-lIjqsE8EISs_98pCYkwcnE0mG0Ew/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTk5/ODUtMTQ3OTU5MzA1/MS0xMjUwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/tzjMMSu59lkrYmxL5dgxr3_ji4K5wSNyWq73im6o9Fg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTk5/ODUtMTQ3OTU5MzA1/MS0xMjUwLmpwZWc.jpeg",
+    "id": 2195793,
+    "discogs_id": 2195793,
+    "title": "Crooked Rain Crooked Rain",
+    "artist": "Pavement",
+    "year": 2010,
+    "cover_image": "https://i.discogs.com/hhyxOSzCdyCLqz17cTcJNyf28L21YD21HrFL92_0eVY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU3/OTMtMTQ5MzE4MTA5/My05NjQ0LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Ad_JGC4XDeW-9eSu4xmpueX7u6YrgYzbK4pB_6ZIMco/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU3/OTMtMTQ5MzE4MTA5/My05NjQ0LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Prog Rock"
+      "Alternative Rock"
     ],
-    "label": "Pink Floyd Records",
-    "discogs_url": "https://www.discogs.com/release/9359985"
+    "label": "Matador",
+    "discogs_url": "https://www.discogs.com/release/2195793"
   }
 }
