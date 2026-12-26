@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-26T10:52:05.618282+00:00",
+  "generated_at": "2026-12-26T15:58:22.246314+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2195793,
-    "discogs_id": 2195793,
-    "title": "Crooked Rain Crooked Rain",
-    "artist": "Pavement",
-    "year": 2010,
-    "cover_image": "https://i.discogs.com/hhyxOSzCdyCLqz17cTcJNyf28L21YD21HrFL92_0eVY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU3/OTMtMTQ5MzE4MTA5/My05NjQ0LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/Ad_JGC4XDeW-9eSu4xmpueX7u6YrgYzbK4pB_6ZIMco/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU3/OTMtMTQ5MzE4MTA5/My05NjQ0LmpwZWc.jpeg",
+    "id": 5612580,
+    "discogs_id": 5612580,
+    "title": "Too Slow To Disco",
+    "artist": "Various",
+    "year": 2014,
+    "cover_image": "https://i.discogs.com/35ZloRzRz1IVS2fIEAFgt7dqFQ6W9CXWMkeaKd4P5-U/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTI1/ODAtMTQwNDA2NzE5/MS0yNDY3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/YR36wDwZn9m9LxSKyzG7yczswjZJtGwNbE6zE7L0WX0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTI1/ODAtMTQwNDA2NzE5/MS0yNDY3LmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Alternative Rock"
+      "Soft Rock",
+      "AOR"
     ],
-    "label": "Matador",
-    "discogs_url": "https://www.discogs.com/release/2195793"
+    "label": "How Do You Are?",
+    "discogs_url": "https://www.discogs.com/release/5612580"
   }
 }
