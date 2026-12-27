@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T19:51:42.434576+00:00",
+  "generated_at": "2026-12-27T11:00:12.741047+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 5701079,
-    "discogs_id": 5701079,
-    "title": "Everybody Down",
-    "artist": "Kate Tempest",
-    "year": 2014,
-    "cover_image": "https://i.discogs.com/k14xvo1BSm39VcuUEVDXktuiNFFNEw04Xpv12lkiamw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDEw/NzktMTUyMTczMDgz/NS02Mjc2LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/y1-un4K-2Cx_pkbtWfKJOdME-8U9e0i8aVaYcWtSuJg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDEw/NzktMTUyMTczMDgz/NS02Mjc2LmpwZWc.jpeg",
+    "id": 4352975,
+    "discogs_id": 4352975,
+    "title": "Tuff Cut 01",
+    "artist": "Late Nite Tuff Guy",
+    "year": 2013,
+    "cover_image": "https://i.discogs.com/DZKhw6LF_RZJTCIJAh4XAQABbkdwCVYZKyTGjbZQ0Y4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTI5/NzUtMTYyODg1Mzk1/My02Nzg0LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/fyuSXRRYwQq06faExJf22mnmZ-XgeT3_mVjhV2A4bEI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTI5/NzUtMTYyODg1Mzk1/My02Nzg0LmpwZWc.jpeg",
     "genres": [
       "Electronic",
-      "Hip Hop"
+      "Rock",
+      "Funk / Soul"
     ],
     "styles": [
-      "Downtempo",
-      "Spoken Word"
+      "Disco"
     ],
-    "label": "Big Dada Recordings",
-    "discogs_url": "https://www.discogs.com/release/5701079"
+    "label": "Tuff Cut",
+    "discogs_url": "https://www.discogs.com/release/4352975"
   }
 }
