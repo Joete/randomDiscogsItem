@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-27T16:44:41.790208+00:00",
+  "generated_at": "2026-12-27T20:17:40.609087+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 4607026,
-    "discogs_id": 4607026,
-    "title": "Hot Rocks 1964-1971 ",
-    "artist": "The Rolling Stones",
-    "year": 2013,
-    "cover_image": "https://i.discogs.com/Ps9fBl8d5bWNR9SI1IYbGRpKbQ0H-Z7qZ6ytioWt9PU/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDcw/MjYtMTM4MDkxNTU2/NS03NDkzLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/9i-n_l_l7Ijbjmlg0hHGURT2SBOiGzMXaPcgE_UBsk4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDcw/MjYtMTM4MDkxNTU2/NS03NDkzLmpwZWc.jpeg",
+    "id": 1163123,
+    "discogs_id": 1163123,
+    "title": "Bindemittel",
+    "artist": "Bindemittel",
+    "year": 1996,
+    "cover_image": "https://i.discogs.com/tslVhwwOk4u6AiAVXwXVhzyEq9dpFcFyGwicxGB7KOw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMx/MjMtMTQzNTUxODQ1/MS04OTAzLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/81FOrMVCcDEemJ0amqWlw3-7cy8w_yMm7965PqQkKSo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMx/MjMtMTQzNTUxODQ1/MS04OTAzLmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Classic Rock"
+      "Alternative Rock",
+      "Funk Metal",
+      "Punk"
     ],
-    "label": "ABKCO",
-    "discogs_url": "https://www.discogs.com/release/4607026"
+    "label": "WEA",
+    "discogs_url": "https://www.discogs.com/release/1163123"
   }
 }
