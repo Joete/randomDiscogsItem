@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-27T20:17:40.609087+00:00",
+  "generated_at": "2026-12-28T12:53:52.699786+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1163123,
-    "discogs_id": 1163123,
-    "title": "Bindemittel",
-    "artist": "Bindemittel",
-    "year": 1996,
-    "cover_image": "https://i.discogs.com/tslVhwwOk4u6AiAVXwXVhzyEq9dpFcFyGwicxGB7KOw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMx/MjMtMTQzNTUxODQ1/MS04OTAzLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/81FOrMVCcDEemJ0amqWlw3-7cy8w_yMm7965PqQkKSo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjMx/MjMtMTQzNTUxODQ1/MS04OTAzLmpwZWc.jpeg",
+    "id": 1178632,
+    "discogs_id": 1178632,
+    "title": "Sky Blue Sky",
+    "artist": "Wilco",
+    "year": 2007,
+    "cover_image": "https://i.discogs.com/Jssz8Srig7VC4KaEJ64Di66qmzRhJ1Fa3JjfuKRkTns/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzg2/MzItMTc0MzE3ODc5/Mi05MTk3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/AkDBXnSocW5_qaqX6rNSlk8x8-m7ofZnbeZjp1ul-DI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzg2/MzItMTc0MzE3ODc5/Mi05MTk3LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Rock",
+      "Folk, World, & Country"
     ],
     "styles": [
-      "Alternative Rock",
-      "Funk Metal",
-      "Punk"
+      "Alternative Rock"
     ],
-    "label": "WEA",
-    "discogs_url": "https://www.discogs.com/release/1163123"
+    "label": "Nonesuch",
+    "discogs_url": "https://www.discogs.com/release/1178632"
   }
 }
