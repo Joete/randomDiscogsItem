@@ -1,26 +1,22 @@
 {
-  "generated_at": "2026-12-28T20:29:30.250353+00:00",
+  "generated_at": "2026-12-29T00:23:34.146305+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 30045469,
-    "discogs_id": 30045469,
-    "title": "The Rabbit That Hunts Tigers",
-    "artist": "YĪN YĪN",
-    "year": 2023,
-    "cover_image": "https://i.discogs.com/NsJfNwXJCLSaBSQBJtoQGGPIKRYH2YS-u9SyNem1RVA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ1/NDY5LTE3MDk5ODM1/NzktOTc0My5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/XlV0WFFD0nB2rf4Xvc6aeOlE9gMBAXqCqWhUs0u8OMY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ1/NDY5LTE3MDk5ODM1/NzktOTc0My5qcGVn.jpeg",
+    "id": 3145366,
+    "discogs_id": 3145366,
+    "title": "Mark Hollis",
+    "artist": "Mark Hollis",
+    "year": 2011,
+    "cover_image": "https://i.discogs.com/x9J9ovsbSR0_U-mWnOmqnfzNQxkAAyu-AEP7pn-6dEQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDUz/NjYtMTcxNDU0NTY5/NS0yMjIwLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/Wj0BBY3j3arfHNqoWYs6o6TpWf5XLVcCvki7F_LFpgU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDUz/NjYtMTcxNDU0NTY5/NS0yMjIwLmpwZWc.jpeg",
     "genres": [
-      "Rock",
-      "Funk / Soul",
-      "Folk, World, & Country"
+      "Rock"
     ],
     "styles": [
-      "Psychedelic Rock",
-      "Instrumental",
-      "Disco",
-      "Funk"
+      "Acoustic",
+      "Post Rock"
     ],
-    "label": "Les Disques Bongo Joe",
-    "discogs_url": "https://www.discogs.com/release/30045469"
+    "label": "Ba Da Bing!",
+    "discogs_url": "https://www.discogs.com/release/3145366"
   }
 }
