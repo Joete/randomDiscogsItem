@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-29T17:38:45.080415+00:00",
+  "generated_at": "2026-12-29T21:58:47.745994+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 6056662,
-    "discogs_id": 6056662,
-    "title": "Mean Love",
-    "artist": "Sinkane",
-    "year": 2014,
-    "cover_image": "https://i.discogs.com/zBOXzGiWmK8ah4I1WxHqMeYu5LEdNCjdi-L5dbFsfTQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY2/NjItMTQwOTk0Njgz/MS04MzU4LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/EYdQhpmjlBs2UJ2NMR8rzNpchxf_FKp8E-hnkdlwxhI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY2/NjItMTQwOTk0Njgz/MS04MzU4LmpwZWc.jpeg",
+    "id": 617486,
+    "discogs_id": 617486,
+    "title": "Breakfast In America",
+    "artist": "Supertramp",
+    "year": 1979,
+    "cover_image": "https://i.discogs.com/dAnSPILkX9pc1_zH0iWdoPIfT7fo16z21f-Q7qRMrGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzQ4/Ni0xNDU5MDM1Mjc2/LTg5MTUuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/ne4o8kgkxyAldUGMrEIkkdy0xtk7jo7PVqWbepEzSAc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzQ4/Ni0xNDU5MDM1Mjc2/LTg5MTUuanBlZw.jpeg",
     "genres": [
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Neo Soul"
+      "Art Rock",
+      "Pop Rock"
     ],
-    "label": "City Slang",
-    "discogs_url": "https://www.discogs.com/release/6056662"
+    "label": "A&M Records",
+    "discogs_url": "https://www.discogs.com/release/617486"
   }
 }
