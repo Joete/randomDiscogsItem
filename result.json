@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-29T12:09:07.299884+00:00",
+  "generated_at": "2026-12-29T17:38:45.080415+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3610393,
-    "discogs_id": 3610393,
-    "title": "Greatest Hits (1972-1978)",
-    "artist": "Steely Dan",
-    "year": 1978,
-    "cover_image": "https://i.discogs.com/w6D0XkNyPjOa5Ircrw6I27KtZb1VwXmXeufhd6TaB-w/rs:fit/g:sm/q:90/h:462/w:463/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MTAz/OTMtMTM2NTMyNDU1/OC03NTU3LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/6yM0x9bOgUS_DoHjdBJ6DlHugEfldVhD0r5gbgatSlQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MTAz/OTMtMTM2NTMyNDU1/OC03NTU3LmpwZWc.jpeg",
+    "id": 6056662,
+    "discogs_id": 6056662,
+    "title": "Mean Love",
+    "artist": "Sinkane",
+    "year": 2014,
+    "cover_image": "https://i.discogs.com/zBOXzGiWmK8ah4I1WxHqMeYu5LEdNCjdi-L5dbFsfTQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY2/NjItMTQwOTk0Njgz/MS04MzU4LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/EYdQhpmjlBs2UJ2NMR8rzNpchxf_FKp8E-hnkdlwxhI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY2/NjItMTQwOTk0Njgz/MS04MzU4LmpwZWc.jpeg",
     "genres": [
-      "Jazz",
-      "Rock"
+      "Funk / Soul"
     ],
     "styles": [
-      "Fusion",
-      "Pop Rock"
+      "Neo Soul"
     ],
-    "label": "ABC Records",
-    "discogs_url": "https://www.discogs.com/release/3610393"
+    "label": "City Slang",
+    "discogs_url": "https://www.discogs.com/release/6056662"
   }
 }
