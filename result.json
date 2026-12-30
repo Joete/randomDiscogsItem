@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-30T17:23:47.593401+00:00",
+  "generated_at": "2026-12-30T21:45:30.694425+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 2459925,
-    "discogs_id": 2459925,
-    "title": "Greatest Hits",
-    "artist": "Simon & Garfunkel",
-    "year": 1972,
-    "cover_image": "https://i.discogs.com/pFekzEgO5jsP-Uo7qcj2x-72gOUcFGLr-ise8UMdlgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTk5/MjUtMTU4MjU0OTM1/NS04MDExLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/C6lz7Z9zsUe0vfsNNv1KOJA3P7qFPpRgVXZuDjOurDU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTk5/MjUtMTU4MjU0OTM1/NS04MDExLmpwZWc.jpeg",
+    "id": 984413,
+    "discogs_id": 984413,
+    "title": "Circushead",
+    "artist": "The Jeremy Days",
+    "year": 1990,
+    "cover_image": "https://i.discogs.com/ybtxw9vqtV6oVaNIKMDavOFvgDADgfHNefMOljz2jjI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDQx/My0xNDU4NjM3OTU3/LTM5NDMuanBlZw.jpeg",
+    "thumb": "https://i.discogs.com/DtFcUnKxRNhMBIQxxFtcuMUd3m087_yc0Ad3YB4cvPs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDQx/My0xNDU4NjM3OTU3/LTM5NDMuanBlZw.jpeg",
     "genres": [
-      "Rock"
+      "Pop"
     ],
     "styles": [
-      "Folk Rock",
-      "Classic Rock"
+      "Pop Rock"
     ],
-    "label": "CBS",
-    "discogs_url": "https://www.discogs.com/release/2459925"
+    "label": "Polydor",
+    "discogs_url": "https://www.discogs.com/release/984413"
   }
 }
