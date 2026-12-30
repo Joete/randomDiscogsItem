@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T11:39:33.746744+00:00",
+  "generated_at": "2026-12-30T17:23:47.593401+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 4205883,
-    "discogs_id": 4205883,
-    "title": "If Children",
-    "artist": "Wye Oak",
-    "year": 2008,
-    "cover_image": "https://i.discogs.com/wQm6iW9qYg8xB7_rCt6OaEtwi1U8PVa5WXpMbgUTasA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDU4/ODMtMTM5MzU5Nzk0/Ny04OTcwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/ckj7FlyyEB9iXC-MGFz9jXFY1C9-MLJVX0Rg6jQobFg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDU4/ODMtMTM5MzU5Nzk0/Ny04OTcwLmpwZWc.jpeg",
+    "id": 2459925,
+    "discogs_id": 2459925,
+    "title": "Greatest Hits",
+    "artist": "Simon & Garfunkel",
+    "year": 1972,
+    "cover_image": "https://i.discogs.com/pFekzEgO5jsP-Uo7qcj2x-72gOUcFGLr-ise8UMdlgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTk5/MjUtMTU4MjU0OTM1/NS04MDExLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/C6lz7Z9zsUe0vfsNNv1KOJA3P7qFPpRgVXZuDjOurDU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTk5/MjUtMTU4MjU0OTM1/NS04MDExLmpwZWc.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
       "Folk Rock",
-      "Indie Rock"
+      "Classic Rock"
     ],
-    "label": "Affairs Of The Heart",
-    "discogs_url": "https://www.discogs.com/release/4205883"
+    "label": "CBS",
+    "discogs_url": "https://www.discogs.com/release/2459925"
   }
 }
