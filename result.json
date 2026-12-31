@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-31T12:00:12.173415+00:00",
+  "generated_at": "2026-12-31T17:38:15.628626+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 15958192,
-    "discogs_id": 15958192,
-    "title": "Automatic",
-    "artist": "Mildlife",
-    "year": 2020,
-    "cover_image": "https://i.discogs.com/kVICbKRSpPP_LRBQIbNzS5RwkwG_BkUq7i61Fko2xoI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU4/MTkyLTE2MTg5NTc1/MzAtNDIyMi5wbmc.jpeg",
-    "thumb": "https://i.discogs.com/vwL8z8R4WRysaLURveij5IG7-Uh5qKxMptF3FwWssp8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU4/MTkyLTE2MTg5NTc1/MzAtNDIyMi5wbmc.jpeg",
+    "id": 1245209,
+    "discogs_id": 1245209,
+    "title": "Vampire Weekend",
+    "artist": "Vampire Weekend",
+    "year": 2008,
+    "cover_image": "https://i.discogs.com/yj6EN8P2G4t2uTVWPoBLub7FpLR-OyIvVX7CbWIrbxg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUy/MDktMTQxMDU2MTA3/NC01MDAwLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/RzN7RqIuOvUwBXKw0jrA72LpbPMZfiuK-cIh4WeSQMo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUy/MDktMTQxMDU2MTA3/NC01MDAwLmpwZWc.jpeg",
     "genres": [
-      "Electronic",
-      "Jazz",
       "Rock"
     ],
     "styles": [
-      "Krautrock",
-      "Jazz-Funk",
-      "Disco"
+      "Indie Rock"
     ],
-    "label": "Heavenly",
-    "discogs_url": "https://www.discogs.com/release/15958192"
+    "label": "XL Recordings",
+    "discogs_url": "https://www.discogs.com/release/1245209"
   }
 }
