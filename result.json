@@ -1,21 +1,25 @@
 {
-  "generated_at": "2026-12-30T21:45:30.694425+00:00",
+  "generated_at": "2026-12-31T12:00:12.173415+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 984413,
-    "discogs_id": 984413,
-    "title": "Circushead",
-    "artist": "The Jeremy Days",
-    "year": 1990,
-    "cover_image": "https://i.discogs.com/ybtxw9vqtV6oVaNIKMDavOFvgDADgfHNefMOljz2jjI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDQx/My0xNDU4NjM3OTU3/LTM5NDMuanBlZw.jpeg",
-    "thumb": "https://i.discogs.com/DtFcUnKxRNhMBIQxxFtcuMUd3m087_yc0Ad3YB4cvPs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDQx/My0xNDU4NjM3OTU3/LTM5NDMuanBlZw.jpeg",
+    "id": 15958192,
+    "discogs_id": 15958192,
+    "title": "Automatic",
+    "artist": "Mildlife",
+    "year": 2020,
+    "cover_image": "https://i.discogs.com/kVICbKRSpPP_LRBQIbNzS5RwkwG_BkUq7i61Fko2xoI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU4/MTkyLTE2MTg5NTc1/MzAtNDIyMi5wbmc.jpeg",
+    "thumb": "https://i.discogs.com/vwL8z8R4WRysaLURveij5IG7-Uh5qKxMptF3FwWssp8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU4/MTkyLTE2MTg5NTc1/MzAtNDIyMi5wbmc.jpeg",
     "genres": [
-      "Pop"
+      "Electronic",
+      "Jazz",
+      "Rock"
     ],
     "styles": [
-      "Pop Rock"
+      "Krautrock",
+      "Jazz-Funk",
+      "Disco"
     ],
-    "label": "Polydor",
-    "discogs_url": "https://www.discogs.com/release/984413"
+    "label": "Heavenly",
+    "discogs_url": "https://www.discogs.com/release/15958192"
   }
 }
