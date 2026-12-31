@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-31T17:38:15.628626+00:00",
+  "generated_at": "2026-12-31T21:40:14.670270+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1245209,
-    "discogs_id": 1245209,
-    "title": "Vampire Weekend",
-    "artist": "Vampire Weekend",
-    "year": 2008,
-    "cover_image": "https://i.discogs.com/yj6EN8P2G4t2uTVWPoBLub7FpLR-OyIvVX7CbWIrbxg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUy/MDktMTQxMDU2MTA3/NC01MDAwLmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/RzN7RqIuOvUwBXKw0jrA72LpbPMZfiuK-cIh4WeSQMo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUy/MDktMTQxMDU2MTA3/NC01MDAwLmpwZWc.jpeg",
+    "id": 3011001,
+    "discogs_id": 3011001,
+    "title": "Controversy",
+    "artist": "Prince",
+    "year": 1981,
+    "cover_image": "https://i.discogs.com/Ex6jggCKjuGw1WNN-fI6PZEx87vGumeQ07S0I02yO7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTEw/MDEtMTM0Njc2ODU1/OS0zMTI3LmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/C_EuktKneoqtMbJXYiJa0kr2L6ENHtySiS-m1TtBsFA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTEw/MDEtMTM0Njc2ODU1/OS0zMTI3LmpwZWc.jpeg",
     "genres": [
-      "Rock"
+      "Electronic",
+      "Funk / Soul"
     ],
     "styles": [
-      "Indie Rock"
+      "Synth-pop",
+      "Funk"
     ],
-    "label": "XL Recordings",
-    "discogs_url": "https://www.discogs.com/release/1245209"
+    "label": "Warner Bros. Records",
+    "discogs_url": "https://www.discogs.com/release/3011001"
   }
 }
