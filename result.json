@@ -1,21 +1,23 @@
 {
-  "generated_at": "2027-01-01T17:50:45.839644+00:00",
+  "generated_at": "2027-01-01T21:54:57.466493+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 5745562,
-    "discogs_id": 5745562,
-    "title": "Sound Affects",
-    "artist": "The Jam",
-    "year": 2014,
-    "cover_image": "https://i.discogs.com/J05aCs5QGVnYEx4AsEgef_O1p95HJlkxrbSAjTJeBcY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDU1/NjItMTYxMTkzMTM5/MC05NjY2LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/bFb7G1k8mTPCFX_iDbk0Axk_9oHMLI0WjcL3IUbGaoQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDU1/NjItMTYxMTkzMTM5/MC05NjY2LmpwZWc.jpeg",
+    "id": 1238437,
+    "discogs_id": 1238437,
+    "title": "Emperor Tomato Ketchup",
+    "artist": "Stereolab",
+    "year": 1996,
+    "cover_image": "https://i.discogs.com/COFvibqwP8AsZHNRnvaEFo5Pl9c0coeCJH0VChlxsd0/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg0/MzctMTIxMTM2MjE1/Ni5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/VgUvY9dmS4e6TwZ3EM9Hp5mDli-0CREEnwJfA7BbXio/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg0/MzctMTIxMTM2MjE1/Ni5qcGVn.jpeg",
     "genres": [
       "Rock"
     ],
     "styles": [
-      "Mod"
+      "Indie Rock",
+      "Post Rock",
+      "Krautrock"
     ],
-    "label": "Polydor",
-    "discogs_url": "https://www.discogs.com/release/5745562"
+    "label": "Elektra",
+    "discogs_url": "https://www.discogs.com/release/1238437"
   }
 }
