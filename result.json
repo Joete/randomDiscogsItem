@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-31T21:40:14.670270+00:00",
+  "generated_at": "2027-01-01T12:22:06.928651+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 3011001,
-    "discogs_id": 3011001,
-    "title": "Controversy",
-    "artist": "Prince",
-    "year": 1981,
-    "cover_image": "https://i.discogs.com/Ex6jggCKjuGw1WNN-fI6PZEx87vGumeQ07S0I02yO7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTEw/MDEtMTM0Njc2ODU1/OS0zMTI3LmpwZWc.jpeg",
-    "thumb": "https://i.discogs.com/C_EuktKneoqtMbJXYiJa0kr2L6ENHtySiS-m1TtBsFA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTEw/MDEtMTM0Njc2ODU1/OS0zMTI3LmpwZWc.jpeg",
+    "id": 1618449,
+    "discogs_id": 1618449,
+    "title": "Greetings From Asbury Park N.J.",
+    "artist": "Bruce Springsteen",
+    "year": 1986,
+    "cover_image": "https://i.discogs.com/wzFh1NJUh1rV0McXHf6VZAbHmqjnMzl9EeipXZ4f5sw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg0/NDktMTY1NzExNTMz/MC0zMjUzLmpwZWc.jpeg",
+    "thumb": "https://i.discogs.com/mtjZPCFlKlRu03w-Eu0VVeEFPxn6PQuSBnEKVgvzoyM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg0/NDktMTY1NzExNTMz/MC0zMjUzLmpwZWc.jpeg",
     "genres": [
-      "Electronic",
-      "Funk / Soul"
+      "Rock"
     ],
     "styles": [
-      "Synth-pop",
-      "Funk"
+      "Folk Rock",
+      "Pop Rock"
     ],
-    "label": "Warner Bros. Records",
-    "discogs_url": "https://www.discogs.com/release/3011001"
+    "label": "CBS",
+    "discogs_url": "https://www.discogs.com/release/1618449"
   }
 }
