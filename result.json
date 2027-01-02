@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T21:54:57.466493+00:00",
+  "generated_at": "2027-01-02T11:12:34.239476+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 1238437,
-    "discogs_id": 1238437,
-    "title": "Emperor Tomato Ketchup",
-    "artist": "Stereolab",
-    "year": 1996,
-    "cover_image": "https://i.discogs.com/COFvibqwP8AsZHNRnvaEFo5Pl9c0coeCJH0VChlxsd0/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg0/MzctMTIxMTM2MjE1/Ni5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/VgUvY9dmS4e6TwZ3EM9Hp5mDli-0CREEnwJfA7BbXio/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg0/MzctMTIxMTM2MjE1/Ni5qcGVn.jpeg",
+    "id": 14664948,
+    "discogs_id": 14664948,
+    "title": "Deleter",
+    "artist": "Holy Fuck",
+    "year": 2020,
+    "cover_image": "https://i.discogs.com/Z2wnDIUmKMZzJgAvnYYTOC-iL4fynwpIc17mjlgV3vk/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjY0/OTQ4LTE1ODEwMDk0/MzEtOTc4NS5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/KVcHs4ICcqwRzZsAJ5s1gmNKdT9LvExvj1q3jxotCCU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjY0/OTQ4LTE1ODEwMDk0/MzEtOTc4NS5qcGVn.jpeg",
     "genres": [
+      "Electronic",
       "Rock"
     ],
     "styles": [
-      "Indie Rock",
-      "Post Rock",
-      "Krautrock"
+      "Krautrock",
+      "Deep House"
     ],
-    "label": "Elektra",
-    "discogs_url": "https://www.discogs.com/release/1238437"
+    "label": "Holy Ef Music",
+    "discogs_url": "https://www.discogs.com/release/14664948"
   }
 }
