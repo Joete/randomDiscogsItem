@@ -1,23 +1,24 @@
 {
-  "generated_at": "2027-01-02T11:12:34.239476+00:00",
+  "generated_at": "2027-01-02T16:42:53.467872+00:00",
   "total_in_collection": 1158,
   "result": {
-    "id": 14664948,
-    "discogs_id": 14664948,
-    "title": "Deleter",
-    "artist": "Holy Fuck",
-    "year": 2020,
-    "cover_image": "https://i.discogs.com/Z2wnDIUmKMZzJgAvnYYTOC-iL4fynwpIc17mjlgV3vk/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjY0/OTQ4LTE1ODEwMDk0/MzEtOTc4NS5qcGVn.jpeg",
-    "thumb": "https://i.discogs.com/KVcHs4ICcqwRzZsAJ5s1gmNKdT9LvExvj1q3jxotCCU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjY0/OTQ4LTE1ODEwMDk0/MzEtOTc4NS5qcGVn.jpeg",
+    "id": 1729629,
+    "discogs_id": 1729629,
+    "title": "Check Your Head",
+    "artist": "Beastie Boys",
+    "year": 2009,
+    "cover_image": "https://i.discogs.com/YKa3F2ObQuFcL1wN8NFKRImhWAJydaxoNM93xcM7M8g/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjk2/MjktMTI5NjkyNTM2/MS5qcGVn.jpeg",
+    "thumb": "https://i.discogs.com/1iu8dZ1iOFcyDd7RwX9JzH2u37fcQzHsL0O8KyYswYs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjk2/MjktMTI5NjkyNTM2/MS5qcGVn.jpeg",
     "genres": [
-      "Electronic",
+      "Hip Hop",
+      "Jazz",
       "Rock"
     ],
     "styles": [
-      "Krautrock",
-      "Deep House"
+      "Cut-up/DJ",
+      "Fusion"
     ],
-    "label": "Holy Ef Music",
-    "discogs_url": "https://www.discogs.com/release/14664948"
+    "label": "Grand Royal",
+    "discogs_url": "https://www.discogs.com/release/1729629"
   }
 }
